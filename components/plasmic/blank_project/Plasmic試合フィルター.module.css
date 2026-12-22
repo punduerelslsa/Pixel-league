@@ -1,0 +1,55 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  column-gap: 4px;
+  background: rgb(21, 31, 50);
+  position: relative;
+  border-radius: 4px;
+  padding: 4px;
+  border: 1px solid rgb(53, 64, 82);
+}
+.button__u7Qxi {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  color: rgb(21, 28, 41);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgb(198, 174, 119);
+  border-radius: 3px;
+  padding: 14px 8px;
+  border: medium none currentcolor;
+}
+.button__vvRz2 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  color: rgb(137, 150, 171);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0);
+  border-radius: 3px;
+  padding: 14px 8px;
+  border: medium none currentcolor;
+}
+.button__uqw58 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  color: rgb(137, 150, 171);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0);
+  border-radius: 3px;
+  padding: 14px 8px;
+  border: medium none currentcolor;
+}

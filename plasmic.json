@@ -1,0 +1,475 @@
+{
+  "platform": "nextjs",
+  "code": {
+    "lang": "ts",
+    "scheme": "blackbox",
+    "reactRuntime": "classic"
+  },
+  "style": {
+    "scheme": "css-modules",
+    "defaultStyleCssFilePath": "plasmic/plasmic__default_style.css"
+  },
+  "images": {
+    "scheme": "public-files",
+    "publicDir": "../public",
+    "publicUrlPrefix": "/"
+  },
+  "srcDir": "components",
+  "defaultPlasmicDir": "./plasmic",
+  "projects": [
+    {
+      "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+      "projectApiToken": "g9K72su5LI6oqQNq03QcbesQB9jGfivlOP1zBVkmR1VJ5W0raSr7BTJVhBAHoi02p1EzLngbX8bOFyG5sRg",
+      "projectName": "Blank project",
+      "version": "latest",
+      "cssFilePath": "plasmic/blank_project/plasmic.css",
+      "components": [
+        {
+          "id": "bVAfHrDOcVXW",
+          "name": "ホームページ",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicホームページ.tsx",
+          "importSpec": {
+            "modulePath": "../pages/index.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicホームページ.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/"
+        },
+        {
+          "id": "kcum20Nq5SS6",
+          "name": "サイドバー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicサイドバー.tsx",
+          "importSpec": {
+            "modulePath": "サイドバー.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicサイドバー.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "KziQz-DYMLR4",
+          "name": "メインページレイアウト",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicメインページレイアウト.tsx",
+          "importSpec": {
+            "modulePath": "メインページレイアウト.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicメインページレイアウト.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "8uT92lQxSgZ3",
+          "name": "試合日程・結果",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic試合日程・結果.tsx",
+          "importSpec": {
+            "modulePath": "../pages/matches.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic試合日程・結果.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/matches"
+        },
+        {
+          "id": "6gICpePZQU5w",
+          "name": "チーム順位",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicチーム順位.tsx",
+          "importSpec": {
+            "modulePath": "../pages/standings.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicチーム順位.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/standings"
+        },
+        {
+          "id": "6pOuMSU6fAi4",
+          "name": "プレイランキング",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicプレイランキング.tsx",
+          "importSpec": {
+            "modulePath": "../pages/rankings.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicプレイランキング.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/rankings"
+        },
+        {
+          "id": "okgeBTmikhNQ",
+          "name": "チーム一覧",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicチーム一覧.tsx",
+          "importSpec": {
+            "modulePath": "../pages/teams.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicチーム一覧.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/teams"
+        },
+        {
+          "id": "vTdYREe0ML1W",
+          "name": "クリップ",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicクリップ.tsx",
+          "importSpec": {
+            "modulePath": "../pages/clips.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicクリップ.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/clips"
+        },
+        {
+          "id": "RTgzZsWgn5Ix",
+          "name": "大会ルール・規約",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic大会ルール・規約.tsx",
+          "importSpec": {
+            "modulePath": "../pages/rules.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic大会ルール・規約.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/rules"
+        },
+        {
+          "id": "1HzcNaTrVab1",
+          "name": "大会エントリー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic大会エントリー.tsx",
+          "importSpec": {
+            "modulePath": "../pages/entry.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic大会エントリー.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/entry"
+        },
+        {
+          "id": "y1dfVcRHSZHP",
+          "name": "管理者ログイン",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic管理者ログイン.tsx",
+          "importSpec": {
+            "modulePath": "../pages/admin/login.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic管理者ログイン.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/admin/login"
+        },
+        {
+          "id": "g-DWOV4WOMG-",
+          "name": "カウントダウン",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicカウントダウン.tsx",
+          "importSpec": {
+            "modulePath": "カウントダウン.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicカウントダウン.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "02t3qA60odh1",
+          "name": "お知らせ",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicお知らせ.tsx",
+          "importSpec": {
+            "modulePath": "お知らせ.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicお知らせ.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "w4BnC0mWlbKT",
+          "name": "大会概要",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic大会概要.tsx",
+          "importSpec": {
+            "modulePath": "../pages/info.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic大会概要.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/info"
+        },
+        {
+          "id": "PiwzP2I02IZ6",
+          "name": "次の試合",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic次の試合.tsx",
+          "importSpec": {
+            "modulePath": "次の試合.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic次の試合.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "C-E9j44hoJ6C",
+          "name": "試合予定",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic試合予定.tsx",
+          "importSpec": {
+            "modulePath": "試合予定.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic試合予定.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "YEIcpwps_sco",
+          "name": "試合フィルター",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic試合フィルター.tsx",
+          "importSpec": {
+            "modulePath": "試合フィルター.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic試合フィルター.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "nsl4R5Bvqub-",
+          "name": "チーム順位2",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicチーム順位2.tsx",
+          "importSpec": {
+            "modulePath": "チーム順位2.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicチーム順位2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "HT1DZWwxinks",
+          "name": "チーム順位表",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicチーム順位表.tsx",
+          "importSpec": {
+            "modulePath": "チーム順位表.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicチーム順位表.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "7XthRKwMzXBN",
+          "name": "プレイヤー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicプレイヤー.tsx",
+          "importSpec": {
+            "modulePath": "プレイヤー.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicプレイヤー.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "HDt_ynBFwo8a",
+          "name": "チーム",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicチーム.tsx",
+          "importSpec": {
+            "modulePath": "チーム.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicチーム.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "TPvjNKjvmlhi",
+          "name": "ランキング切り替え",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicランキング切り替え.tsx",
+          "importSpec": {
+            "modulePath": "ランキング切り替え.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicランキング切り替え.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "3hn_dLPY7VYc",
+          "name": "個人ランキング表彰",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic個人ランキング表彰.tsx",
+          "importSpec": {
+            "modulePath": "個人ランキング表彰.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic個人ランキング表彰.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "QOKeCSLxLxW_",
+          "name": "個人ランキング",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic個人ランキング.tsx",
+          "importSpec": {
+            "modulePath": "個人ランキング.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic個人ランキング.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "KI2Cak3PJwhZ",
+          "name": "個人ランキング全体",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic個人ランキング全体.tsx",
+          "importSpec": {
+            "modulePath": "個人ランキング全体.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic個人ランキング全体.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "mbwYPtSfJclE",
+          "name": "クリップ投稿",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicクリップ投稿.tsx",
+          "importSpec": {
+            "modulePath": "クリップ投稿.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicクリップ投稿.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "y5rsWoqdDAUk",
+          "name": "クリップ動画サムネ",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicクリップ動画サムネ.tsx",
+          "importSpec": {
+            "modulePath": "クリップ動画サムネ.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicクリップ動画サムネ.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        }
+      ],
+      "icons": [
+        {
+          "id": "fAfnwMT9gOFm",
+          "name": "IconIcon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon.tsx"
+        },
+        {
+          "id": "mQYewr2YeKd7",
+          "name": "Icon2Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon2.tsx"
+        },
+        {
+          "id": "MlnjWRL0aFA2",
+          "name": "Icon3Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon3.tsx"
+        },
+        {
+          "id": "l7xNbihtkeDW",
+          "name": "Icon4Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon4.tsx"
+        },
+        {
+          "id": "Mtf0L72pO9qO",
+          "name": "Icon5Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon5.tsx"
+        },
+        {
+          "id": "ciYPCFA-2KWT",
+          "name": "Icon6Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon6.tsx"
+        },
+        {
+          "id": "YTv87GS-P0qY",
+          "name": "Icon7Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon7.tsx"
+        },
+        {
+          "id": "l1AadS35gTEU",
+          "name": "Icon8Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon8.tsx"
+        },
+        {
+          "id": "2m-salfoSkH_",
+          "name": "Icon9Icon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Icon9.tsx"
+        },
+        {
+          "id": "NpWDylI1yYb3",
+          "name": "AboutIconSvgIcon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__AboutIconSvg.tsx"
+        }
+      ],
+      "images": [],
+      "indirect": false,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/blank_project/PlasmicStyleTokensProvider.tsx",
+      "dataTokensFilePath": "",
+      "projectModuleFilePath": "plasmic/blank_project/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "iNwfiwnOmfbr",
+          "name": "PlasmicHead",
+          "displayName": "hostless-plasmic-head",
+          "componentImportPath": "@plasmicapp/react-web"
+        },
+        {
+          "id": "ahDJzjeztwUu",
+          "name": "Fetcher",
+          "displayName": "plasmic-data-source-fetcher",
+          "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        }
+      ],
+      "customFunctions": []
+    }
+  ],
+  "globalVariants": {
+    "variantGroups": []
+  },
+  "wrapPagesWithGlobalContexts": true,
+  "preserveJsImportExtensions": false,
+  "nextjsConfig": {
+    "pagesDir": "../pages"
+  },
+  "cliVersion": "0.1.390",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.390/dist/plasmic.schema.json"
+}

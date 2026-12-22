@@ -1,0 +1,61 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 3px;
+  border-top-color: rgb(53, 64, 82);
+  border-right-color: rgb(53, 64, 82);
+  border-bottom-color: rgb(53, 64, 82);
+  border-left-color: rgb(198, 174, 119);
+  column-gap: 24px;
+  background: rgb(21, 31, 50);
+  position: relative;
+  border-radius: 4px;
+  padding: 24px 28px;
+  border-style: solid;
+}
+.freeBox__cm6SD {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+.freeBox__y7Qx0 {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: rgb(198, 174, 119);
+}
+.freeBox__tqcua {
+  display: flex;
+  flex-direction: column;
+  font-size: 22px;
+  font-weight: 800;
+}
+.span__m8LEo {
+  color: #ffffff;
+}
+.freeBox___4BuWr {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: rgb(137, 150, 171);
+}
+.button {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  color: rgb(12, 18, 32);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgb(198, 174, 119);
+  border-radius: 4px;
+  padding: 14px 24px;
+  border: 1px solid rgb(198, 174, 119);
+}

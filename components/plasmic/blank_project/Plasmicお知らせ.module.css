@@ -1,0 +1,31 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 24px;
+  position: relative;
+  padding: 20px 8px;
+  border-top: 1px solid rgb(48, 58, 75);
+}
+.freeBox__beXpz {
+  display: flex;
+  flex-direction: column;
+  color: rgb(198, 174, 119);
+  font-size: 12px;
+}
+.freeBox__ibfAf {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  font-size: 14px;
+}
+.span__bfKi7 {
+  color: #ffffff;
+}
+.freeBox__bfQFk {
+  display: flex;
+  flex-direction: column;
+  color: rgb(137, 150, 171);
+}
