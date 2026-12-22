@@ -3,7 +3,9 @@
     {
       "projectId": "d1ZYgxyNNzsujdoovDYjrL",
       "version": "latest",
-      "dependencies": {},
+      "dependencies": {
+        "xht6ggYXPaEbYDhYJJ7oxU": "0.7.0"
+      },
       "lang": "ts",
       "fileLocks": [
         {
@@ -29,12 +31,12 @@
         {
           "type": "renderModule",
           "assetId": "kcum20Nq5SS6",
-          "checksum": "448cb62334a43ec48c18f246f3cf79ab"
+          "checksum": "f4e7e90a0ac2256bbb547176f6c99203"
         },
         {
           "type": "cssRules",
           "assetId": "kcum20Nq5SS6",
-          "checksum": "448cb62334a43ec48c18f246f3cf79ab"
+          "checksum": "f4e7e90a0ac2256bbb547176f6c99203"
         },
         {
           "type": "renderModule",
@@ -339,7 +341,31 @@
         {
           "assetId": "d1ZYgxyNNzsujdoovDYjrL",
           "type": "projectCss",
-          "checksum": "cc61961f851208ae319fab8c6041013f"
+          "checksum": "e63505af6b370225b98357d5a83c3030"
+        }
+      ],
+      "codegenVersion": "0.0.3"
+    },
+    {
+      "projectId": "xht6ggYXPaEbYDhYJJ7oxU",
+      "version": "0.7.0",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "assetId": "xht6ggYXPaEbYDhYJJ7oxU",
+          "type": "projectCss",
+          "checksum": "341174577b00577cdfc4e0a07d904a98"
+        },
+        {
+          "assetId": "xht6ggYXPaEbYDhYJJ7oxU",
+          "checksum": "c81a46a466ab74190fbc4dcb069f3c5a",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "xht6ggYXPaEbYDhYJJ7oxU",
+          "checksum": "347d69a18d61530db2a26e91777c5374",
+          "type": "styleTokensProvider"
         }
       ],
       "codegenVersion": "0.0.3"

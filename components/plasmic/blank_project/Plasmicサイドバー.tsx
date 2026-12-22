@@ -59,6 +59,15 @@ import {
   useGlobalActions
 } from "@plasmicapp/react-web/lib/host";
 
+import { useMutablePlasmicQueryData } from "@plasmicapp/query";
+
+import { usePlasmicQueries } from "@plasmicapp/react-web/lib/data-sources";
+import type {
+  PlasmicQuery,
+  PlasmicQueryResult
+} from "@plasmicapp/react-web/lib/data-sources";
+import type { QueryComponentNode } from "@plasmicapp/react-web/lib/data-sources";
+
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/styleTokensProvider
 
@@ -76,6 +85,23 @@ import Icon6Icon from "./icons/PlasmicIcon__Icon6"; // plasmic-import: ciYPCFA-2
 import Icon7Icon from "./icons/PlasmicIcon__Icon7"; // plasmic-import: YTv87GS-P0qY/icon
 import Icon8Icon from "./icons/PlasmicIcon__Icon8"; // plasmic-import: l1AadS35gTEU/icon
 import Icon9Icon from "./icons/PlasmicIcon__Icon9"; // plasmic-import: 2m-salfoSkH_/icon
+
+import { fetch as __fn_fetch } from "@plasmicpkgs/fetch";
+
+const emptyProxy: any = new Proxy(() => "", {
+  get(_, prop) {
+    return prop === Symbol.toPrimitive ? () => "" : emptyProxy;
+  }
+});
+
+function wrapQueriesWithLoadingProxy($q: any): any {
+  return new Proxy($q, {
+    get(target, queryName) {
+      const query = target[queryName];
+      return !query || query.isLoading || !query.data ? emptyProxy : query;
+    }
+  });
+}
 
 createPlasmicElementProxy;
 
@@ -97,7 +123,31 @@ export interface DefaultサイドバーProps {
   className?: string;
 }
 
-const $$ = {};
+const $$ = {
+  fetch: __fn_fetch
+};
+
+const serverQueryTree: QueryComponentNode = {
+  type: "component",
+  queries: {
+    seasonData: {
+      id: "fetch",
+      fn: $$.fetch,
+      args: ({ $q, $props, $ctx, $state }) => [
+        (() => {
+          const __composite = { url: null, method: null };
+          __composite["url"] =
+            "https://pixel-league-api.punduerelslsa.workers.dev/api/seasons";
+          __composite["method"] = "GET";
+          return __composite;
+        })()
+      ]
+    }
+  },
+  propsContext: {},
+  stateSpecs: [],
+  children: []
+};
 
 function useNextRouter() {
   try {
@@ -135,6 +185,8 @@ function Plasmicサイドバー__RenderFunc(props: {
   const $ctx = useDataEnv?.() || {};
   const refsRef = React.useRef({});
   const $refs = refsRef.current;
+
+  const $q = usePlasmicQueries(serverQueryTree, { $ctx, $props, $state: null });
 
   const styleTokensClassNames = _useStyleTokens();
 
@@ -208,7 +260,21 @@ function Plasmicサイドバー__RenderFunc(props: {
               sty.strong
             )}
           >
-            {"2027 SEASON 01"}
+            <React.Fragment>
+              {(() => {
+                try {
+                  return $q.seasonData.data.body.data[0].name;
+                } catch (e) {
+                  if (
+                    e instanceof TypeError ||
+                    e?.plasmicType === "PlasmicUndefinedDataError"
+                  ) {
+                    return "2027 SEASON 01";
+                  }
+                  throw e;
+                }
+              })()}
+            </React.Fragment>
           </strong>
           <span
             className={classNames(

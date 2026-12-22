@@ -460,6 +460,32 @@
         }
       ],
       "customFunctions": []
+    },
+    {
+      "projectId": "xht6ggYXPaEbYDhYJJ7oxU",
+      "projectApiToken": "KIMQgJfi79CvxnH9zBJcMKtcz2wYzpsoPNukHQwsVXI7zV3eLoReOs5nSRMsZTOk1xHvUywnPdg6Z41KJg",
+      "projectName": "@plasmicpkgs/fetch",
+      "version": ">0.0.0",
+      "cssFilePath": "plasmic/plasmicpkgs_fetch/plasmic.css",
+      "components": [],
+      "icons": [],
+      "images": [],
+      "indirect": true,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/plasmicpkgs_fetch/PlasmicStyleTokensProvider.tsx",
+      "dataTokensFilePath": "",
+      "projectModuleFilePath": "plasmic/plasmicpkgs_fetch/plasmic.tsx",
+      "codeComponents": [],
+      "customFunctions": [
+        {
+          "defaultExport": false,
+          "id": "fetch",
+          "importPath": "@plasmicpkgs/fetch",
+          "name": "fetch",
+          "namespace": null
+        }
+      ]
     }
   ],
   "globalVariants": {
