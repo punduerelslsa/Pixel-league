@@ -68,7 +68,7 @@ import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-impor
 
 import "@plasmicapp/react-web/lib/plasmic.css";
 
-import sty from "./Plasmic試合日程・結果.module.css"; // plasmic-import: 8uT92lQxSgZ3/css
+import sty from "./Plasmic試合日程.module.css"; // plasmic-import: 8uT92lQxSgZ3/css
 
 const emptyProxy: any = new Proxy(() => "", {
   get(_, prop) {
@@ -103,16 +103,16 @@ export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
 
 createPlasmicElementProxy;
 
-export type Plasmic試合日程・結果__VariantMembers = {};
-export type Plasmic試合日程・結果__VariantsArgs = {};
-type VariantPropType = keyof Plasmic試合日程・結果__VariantsArgs;
-export const Plasmic試合日程・結果__VariantProps = new Array<VariantPropType>();
+export type Plasmic試合日程__VariantMembers = {};
+export type Plasmic試合日程__VariantsArgs = {};
+type VariantPropType = keyof Plasmic試合日程__VariantsArgs;
+export const Plasmic試合日程__VariantProps = new Array<VariantPropType>();
 
-export type Plasmic試合日程・結果__ArgsType = {};
-type ArgPropType = keyof Plasmic試合日程・結果__ArgsType;
-export const Plasmic試合日程・結果__ArgProps = new Array<ArgPropType>();
+export type Plasmic試合日程__ArgsType = {};
+type ArgPropType = keyof Plasmic試合日程__ArgsType;
+export const Plasmic試合日程__ArgProps = new Array<ArgPropType>();
 
-export type Plasmic試合日程・結果__OverridesType = {
+export type Plasmic試合日程__OverridesType = {
   root?: Flex__<"div">;
   メインページレイアウト?: Flex__<typeof メインページレイアウト>;
   次の試合?: Flex__<typeof 次の試合>;
@@ -121,7 +121,7 @@ export type Plasmic試合日程・結果__OverridesType = {
   footer?: Flex__<"footer">;
 };
 
-export interface Default試合日程・結果Props {}
+export interface Default試合日程Props {}
 
 const $$ = {};
 
@@ -132,10 +132,10 @@ function useNextRouter() {
   return undefined;
 }
 
-function Plasmic試合日程・結果__RenderFunc(props: {
-  variants: Plasmic試合日程・結果__VariantsArgs;
-  args: Plasmic試合日程・結果__ArgsType;
-  overrides: Plasmic試合日程・結果__OverridesType;
+function Plasmic試合日程__RenderFunc(props: {
+  variants: Plasmic試合日程__VariantsArgs;
+  args: Plasmic試合日程__ArgsType;
+  overrides: Plasmic試合日程__OverridesType;
   forNode?: string;
 }) {
   const { variants, overrides, forNode } = props;
@@ -792,20 +792,20 @@ type NodeDefaultElementType = {
 
 type ReservedPropsType = "variants" | "args" | "overrides";
 type NodeOverridesType<T extends NodeNameType> = Pick<
-  Plasmic試合日程・結果__OverridesType,
+  Plasmic試合日程__OverridesType,
   DescendantsType<T>
 >;
 type NodeComponentProps<T extends NodeNameType> =
   // Explicitly specify variants, args, and overrides as objects
   {
-    variants?: Plasmic試合日程・結果__VariantsArgs;
-    args?: Plasmic試合日程・結果__ArgsType;
+    variants?: Plasmic試合日程__VariantsArgs;
+    args?: Plasmic試合日程__ArgsType;
     overrides?: NodeOverridesType<T>;
   } &
     // Specify variants directly as props
-    Omit<Plasmic試合日程・結果__VariantsArgs, ReservedPropsType> &
+    Omit<Plasmic試合日程__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
-    Omit<Plasmic試合日程・結果__ArgsType, ReservedPropsType> &
+    Omit<Plasmic試合日程__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
     Omit<
       NodeOverridesType<T>,
@@ -827,12 +827,12 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
         deriveRenderOpts(props, {
           name: nodeName,
           descendantNames: PlasmicDescendants[nodeName],
-          internalArgPropNames: Plasmic試合日程・結果__ArgProps,
-          internalVariantPropNames: Plasmic試合日程・結果__VariantProps
+          internalArgPropNames: Plasmic試合日程__ArgProps,
+          internalVariantPropNames: Plasmic試合日程__VariantProps
         }),
       [props, nodeName]
     );
-    return Plasmic試合日程・結果__RenderFunc({
+    return Plasmic試合日程__RenderFunc({
       variants,
       args,
       overrides,
@@ -840,15 +840,15 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
     });
   };
   if (nodeName === "root") {
-    func.displayName = "Plasmic\u8a66\u5408\u65e5\u7a0b\u30fb\u7d50\u679c";
+    func.displayName = "Plasmic\u8a66\u5408\u65e5\u7a0b";
   } else {
-    func.displayName = `Plasmic試合日程・結果.${nodeName}`;
+    func.displayName = `Plasmic試合日程.${nodeName}`;
   }
   return func;
 }
 
-export const Plasmic試合日程・結果 = Object.assign(
-  // Top-level Plasmic試合日程・結果 renders the root element
+export const Plasmic試合日程 = Object.assign(
+  // Top-level Plasmic試合日程 renders the root element
   makeNodeComponent("root"),
   {
     // Helper components rendering sub-elements
@@ -862,9 +862,9 @@ export const Plasmic試合日程・結果 = Object.assign(
     試合予定: makeNodeComponent("\u8a66\u5408\u4e88\u5b9a"),
     footer: makeNodeComponent("footer"),
 
-    // Metadata about props expected for Plasmic試合日程・結果
-    internalVariantProps: Plasmic試合日程・結果__VariantProps,
-    internalArgProps: Plasmic試合日程・結果__ArgProps,
+    // Metadata about props expected for Plasmic試合日程
+    internalVariantProps: Plasmic試合日程__VariantProps,
+    internalArgProps: Plasmic試合日程__ArgProps,
 
     pageMetadata: generateDynamicMetadata(wrapQueriesWithLoadingProxy({}), {
       pageRoute: "/matches",
@@ -875,5 +875,5 @@ export const Plasmic試合日程・結果 = Object.assign(
   }
 );
 
-export default Plasmic試合日程・結果;
+export default Plasmic試合日程;
 /* prettier-ignore-end */

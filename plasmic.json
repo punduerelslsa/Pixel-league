@@ -65,20 +65,6 @@
           "componentType": "component"
         },
         {
-          "id": "8uT92lQxSgZ3",
-          "name": "試合日程・結果",
-          "type": "managed",
-          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
-          "renderModuleFilePath": "plasmic/blank_project/Plasmic試合日程・結果.tsx",
-          "importSpec": {
-            "modulePath": "../pages/matches.tsx"
-          },
-          "cssFilePath": "plasmic/blank_project/Plasmic試合日程・結果.module.css",
-          "scheme": "blackbox",
-          "componentType": "page",
-          "path": "/matches"
-        },
-        {
           "id": "6gICpePZQU5w",
           "name": "チーム順位",
           "type": "managed",
@@ -384,6 +370,20 @@
           "scheme": "blackbox",
           "componentType": "page",
           "path": "/rules"
+        },
+        {
+          "id": "8uT92lQxSgZ3",
+          "name": "試合日程",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic試合日程.tsx",
+          "importSpec": {
+            "modulePath": "../pages/matches.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic試合日程.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/matches"
         }
       ],
       "icons": [
