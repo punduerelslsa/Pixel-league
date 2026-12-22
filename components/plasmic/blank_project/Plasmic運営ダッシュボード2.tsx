@@ -164,6 +164,19 @@ function Plasmic運営ダッシュボード2__RenderFunc(props: {
       data-plasmic-root={true}
       data-plasmic-for-node={forNode}
       className={classNames("__wab_instance", sty.root)}
+      seasonName={(() => {
+        try {
+          return $props.dashboard?.season?.name ?? "未定";
+        } catch (e) {
+          if (
+            e instanceof TypeError ||
+            e?.plasmicType === "PlasmicUndefinedDataError"
+          ) {
+            return undefined;
+          }
+          throw e;
+        }
+      })()}
     >
       <div className={classNames("all", sty.freeBox__kk34G)}>
         <div className={classNames("all", sty.freeBox__mCcWd)}>
@@ -213,6 +226,39 @@ function Plasmic運営ダッシュボード2__RenderFunc(props: {
           data-plasmic-name={"\u904b\u55b6\u30b7\u30fc\u30ba\u30f3\u7ba1\u7406"}
           data-plasmic-override={overrides.運営シーズン管理}
           className={classNames("__wab_instance", sty.運営シーズン管理)}
+          nowSeason={(() => {
+            try {
+              return $props.dashboard.season.name;
+            } catch (e) {
+              if (
+                e instanceof TypeError ||
+                e?.plasmicType === "PlasmicUndefinedDataError"
+              ) {
+                return undefined;
+              }
+              throw e;
+            }
+          })()}
+          status={(() => {
+            try {
+              return (
+                {
+                  draft: "準備中",
+                  upcoming: "開催予定",
+                  active: "開催中",
+                  completed: "終了"
+                }[$props.dashboard?.season?.status] ?? "未定"
+              );
+            } catch (e) {
+              if (
+                e instanceof TypeError ||
+                e?.plasmicType === "PlasmicUndefinedDataError"
+              ) {
+                return undefined;
+              }
+              throw e;
+            }
+          })()}
         />
 
         <div className={classNames("all", sty.freeBox__lgSC)}>

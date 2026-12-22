@@ -73,15 +73,18 @@ export type Plasmic運営ヘッダー__VariantsArgs = {};
 type VariantPropType = keyof Plasmic運営ヘッダー__VariantsArgs;
 export const Plasmic運営ヘッダー__VariantProps = new Array<VariantPropType>();
 
-export type Plasmic運営ヘッダー__ArgsType = {};
+export type Plasmic運営ヘッダー__ArgsType = { seasonName?: string };
 type ArgPropType = keyof Plasmic運営ヘッダー__ArgsType;
-export const Plasmic運営ヘッダー__ArgProps = new Array<ArgPropType>();
+export const Plasmic運営ヘッダー__ArgProps = new Array<ArgPropType>(
+  "seasonName"
+);
 
 export type Plasmic運営ヘッダー__OverridesType = {
   root?: Flex__<"div">;
 };
 
 export interface Default運営ヘッダーProps {
+  seasonName?: string;
   className?: string;
 }
 
@@ -105,7 +108,9 @@ function Plasmic運営ヘッダー__RenderFunc(props: {
   const args = React.useMemo(
     () =>
       Object.assign(
-        {},
+        {
+          seasonName: "Season 01"
+        },
         Object.fromEntries(
           Object.entries(props.args).filter(([_, v]) => v !== undefined)
         )

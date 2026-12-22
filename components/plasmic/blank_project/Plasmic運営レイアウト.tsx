@@ -75,10 +75,14 @@ export type Plasmic運営レイアウト__VariantsArgs = {};
 type VariantPropType = keyof Plasmic運営レイアウト__VariantsArgs;
 export const Plasmic運営レイアウト__VariantProps = new Array<VariantPropType>();
 
-export type Plasmic運営レイアウト__ArgsType = { children?: React.ReactNode };
+export type Plasmic運営レイアウト__ArgsType = {
+  children?: React.ReactNode;
+  seasonName?: string;
+};
 type ArgPropType = keyof Plasmic運営レイアウト__ArgsType;
 export const Plasmic運営レイアウト__ArgProps = new Array<ArgPropType>(
-  "children"
+  "children",
+  "seasonName"
 );
 
 export type Plasmic運営レイアウト__OverridesType = {
@@ -91,6 +95,7 @@ export type Plasmic運営レイアウト__OverridesType = {
 
 export interface Default運営レイアウトProps {
   children?: React.ReactNode;
+  seasonName?: string;
   className?: string;
 }
 
@@ -114,7 +119,9 @@ function Plasmic運営レイアウト__RenderFunc(props: {
   const args = React.useMemo(
     () =>
       Object.assign(
-        {},
+        {
+          seasonName: "Season 01"
+        },
         Object.fromEntries(
           Object.entries(props.args).filter(([_, v]) => v !== undefined)
         )
@@ -165,6 +172,19 @@ function Plasmic運営レイアウト__RenderFunc(props: {
           data-plasmic-name={"\u904b\u55b6\u30d8\u30c3\u30c0\u30fc"}
           data-plasmic-override={overrides.運営ヘッダー}
           className={classNames("__wab_instance", sty.運営ヘッダー)}
+          seasonName={(() => {
+            try {
+              return $props.seasonName;
+            } catch (e) {
+              if (
+                e instanceof TypeError ||
+                e?.plasmicType === "PlasmicUndefinedDataError"
+              ) {
+                return undefined;
+              }
+              throw e;
+            }
+          })()}
         />
 
         <div

@@ -74,9 +74,15 @@ type VariantPropType = keyof Plasmic運営シーズン管理__VariantsArgs;
 export const Plasmic運営シーズン管理__VariantProps =
   new Array<VariantPropType>();
 
-export type Plasmic運営シーズン管理__ArgsType = {};
+export type Plasmic運営シーズン管理__ArgsType = {
+  nowSeason?: string;
+  status?: string;
+};
 type ArgPropType = keyof Plasmic運営シーズン管理__ArgsType;
-export const Plasmic運営シーズン管理__ArgProps = new Array<ArgPropType>();
+export const Plasmic運営シーズン管理__ArgProps = new Array<ArgPropType>(
+  "nowSeason",
+  "status"
+);
 
 export type Plasmic運営シーズン管理__OverridesType = {
   root?: Flex__<"div">;
@@ -84,6 +90,8 @@ export type Plasmic運営シーズン管理__OverridesType = {
 };
 
 export interface Default運営シーズン管理Props {
+  nowSeason?: string;
+  status?: string;
   className?: string;
 }
 
@@ -167,7 +175,21 @@ function Plasmic運営シーズン管理__RenderFunc(props: {
               sty.span__wAlL
             )}
           >
-            {"SEASON 01"}
+            <React.Fragment>
+              {(() => {
+                try {
+                  return $props.nowSeason;
+                } catch (e) {
+                  if (
+                    e instanceof TypeError ||
+                    e?.plasmicType === "PlasmicUndefinedDataError"
+                  ) {
+                    return "SEASON 01";
+                  }
+                  throw e;
+                }
+              })()}
+            </React.Fragment>
           </span>
         </div>
         <div className={classNames("all", sty.freeBox___5OTnT)}>
