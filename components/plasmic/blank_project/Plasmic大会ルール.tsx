@@ -65,7 +65,7 @@ import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-impor
 
 import "@plasmicapp/react-web/lib/plasmic.css";
 
-import sty from "./Plasmic大会ルール・規約.module.css"; // plasmic-import: RTgzZsWgn5Ix/css
+import sty from "./Plasmic大会ルール.module.css"; // plasmic-import: RTgzZsWgn5Ix/css
 
 const emptyProxy: any = new Proxy(() => "", {
   get(_, prop) {
@@ -100,22 +100,21 @@ export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
 
 createPlasmicElementProxy;
 
-export type Plasmic大会ルール・規約__VariantMembers = {};
-export type Plasmic大会ルール・規約__VariantsArgs = {};
-type VariantPropType = keyof Plasmic大会ルール・規約__VariantsArgs;
-export const Plasmic大会ルール・規約__VariantProps =
-  new Array<VariantPropType>();
+export type Plasmic大会ルール__VariantMembers = {};
+export type Plasmic大会ルール__VariantsArgs = {};
+type VariantPropType = keyof Plasmic大会ルール__VariantsArgs;
+export const Plasmic大会ルール__VariantProps = new Array<VariantPropType>();
 
-export type Plasmic大会ルール・規約__ArgsType = {};
-type ArgPropType = keyof Plasmic大会ルール・規約__ArgsType;
-export const Plasmic大会ルール・規約__ArgProps = new Array<ArgPropType>();
+export type Plasmic大会ルール__ArgsType = {};
+type ArgPropType = keyof Plasmic大会ルール__ArgsType;
+export const Plasmic大会ルール__ArgProps = new Array<ArgPropType>();
 
-export type Plasmic大会ルール・規約__OverridesType = {
+export type Plasmic大会ルール__OverridesType = {
   root?: Flex__<"div">;
   メインページレイアウト?: Flex__<typeof メインページレイアウト>;
 };
 
-export interface Default大会ルール・規約Props {}
+export interface Default大会ルールProps {}
 
 const $$ = {};
 
@@ -126,10 +125,10 @@ function useNextRouter() {
   return undefined;
 }
 
-function Plasmic大会ルール・規約__RenderFunc(props: {
-  variants: Plasmic大会ルール・規約__VariantsArgs;
-  args: Plasmic大会ルール・規約__ArgsType;
-  overrides: Plasmic大会ルール・規約__OverridesType;
+function Plasmic大会ルール__RenderFunc(props: {
+  variants: Plasmic大会ルール__VariantsArgs;
+  args: Plasmic大会ルール__ArgsType;
+  overrides: Plasmic大会ルール__OverridesType;
   forNode?: string;
 }) {
   const { variants, overrides, forNode } = props;
@@ -1232,20 +1231,20 @@ type NodeDefaultElementType = {
 
 type ReservedPropsType = "variants" | "args" | "overrides";
 type NodeOverridesType<T extends NodeNameType> = Pick<
-  Plasmic大会ルール・規約__OverridesType,
+  Plasmic大会ルール__OverridesType,
   DescendantsType<T>
 >;
 type NodeComponentProps<T extends NodeNameType> =
   // Explicitly specify variants, args, and overrides as objects
   {
-    variants?: Plasmic大会ルール・規約__VariantsArgs;
-    args?: Plasmic大会ルール・規約__ArgsType;
+    variants?: Plasmic大会ルール__VariantsArgs;
+    args?: Plasmic大会ルール__ArgsType;
     overrides?: NodeOverridesType<T>;
   } &
     // Specify variants directly as props
-    Omit<Plasmic大会ルール・規約__VariantsArgs, ReservedPropsType> &
+    Omit<Plasmic大会ルール__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
-    Omit<Plasmic大会ルール・規約__ArgsType, ReservedPropsType> &
+    Omit<Plasmic大会ルール__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
     Omit<
       NodeOverridesType<T>,
@@ -1267,12 +1266,12 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
         deriveRenderOpts(props, {
           name: nodeName,
           descendantNames: PlasmicDescendants[nodeName],
-          internalArgPropNames: Plasmic大会ルール・規約__ArgProps,
-          internalVariantPropNames: Plasmic大会ルール・規約__VariantProps
+          internalArgPropNames: Plasmic大会ルール__ArgProps,
+          internalVariantPropNames: Plasmic大会ルール__VariantProps
         }),
       [props, nodeName]
     );
-    return Plasmic大会ルール・規約__RenderFunc({
+    return Plasmic大会ルール__RenderFunc({
       variants,
       args,
       overrides,
@@ -1280,16 +1279,15 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
     });
   };
   if (nodeName === "root") {
-    func.displayName =
-      "Plasmic\u5927\u4f1a\u30eb\u30fc\u30eb\u30fb\u898f\u7d04";
+    func.displayName = "Plasmic\u5927\u4f1a\u30eb\u30fc\u30eb";
   } else {
-    func.displayName = `Plasmic大会ルール・規約.${nodeName}`;
+    func.displayName = `Plasmic大会ルール.${nodeName}`;
   }
   return func;
 }
 
-export const Plasmic大会ルール・規約 = Object.assign(
-  // Top-level Plasmic大会ルール・規約 renders the root element
+export const Plasmic大会ルール = Object.assign(
+  // Top-level Plasmic大会ルール renders the root element
   makeNodeComponent("root"),
   {
     // Helper components rendering sub-elements
@@ -1297,9 +1295,9 @@ export const Plasmic大会ルール・規約 = Object.assign(
       "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
     ),
 
-    // Metadata about props expected for Plasmic大会ルール・規約
-    internalVariantProps: Plasmic大会ルール・規約__VariantProps,
-    internalArgProps: Plasmic大会ルール・規約__ArgProps,
+    // Metadata about props expected for Plasmic大会ルール
+    internalVariantProps: Plasmic大会ルール__VariantProps,
+    internalArgProps: Plasmic大会ルール__ArgProps,
 
     pageMetadata: generateDynamicMetadata(wrapQueriesWithLoadingProxy({}), {
       pageRoute: "/rules",
@@ -1310,5 +1308,5 @@ export const Plasmic大会ルール・規約 = Object.assign(
   }
 );
 
-export default Plasmic大会ルール・規約;
+export default Plasmic大会ルール;
 /* prettier-ignore-end */

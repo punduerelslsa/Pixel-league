@@ -135,20 +135,6 @@
           "path": "/clips"
         },
         {
-          "id": "RTgzZsWgn5Ix",
-          "name": "大会ルール・規約",
-          "type": "managed",
-          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
-          "renderModuleFilePath": "plasmic/blank_project/Plasmic大会ルール・規約.tsx",
-          "importSpec": {
-            "modulePath": "../pages/rules.tsx"
-          },
-          "cssFilePath": "plasmic/blank_project/Plasmic大会ルール・規約.module.css",
-          "scheme": "blackbox",
-          "componentType": "page",
-          "path": "/rules"
-        },
-        {
           "id": "1HzcNaTrVab1",
           "name": "大会エントリー",
           "type": "managed",
@@ -384,6 +370,20 @@
           "cssFilePath": "plasmic/blank_project/Plasmicクリップ動画サムネ.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "RTgzZsWgn5Ix",
+          "name": "大会ルール",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic大会ルール.tsx",
+          "importSpec": {
+            "modulePath": "../pages/rules.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic大会ルール.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/rules"
         }
       ],
       "icons": [

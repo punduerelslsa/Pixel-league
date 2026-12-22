@@ -8,11 +8,6 @@
       "fileLocks": [
         {
           "assetId": "d1ZYgxyNNzsujdoovDYjrL",
-          "type": "projectCss",
-          "checksum": "cc61961f851208ae319fab8c6041013f"
-        },
-        {
-          "assetId": "d1ZYgxyNNzsujdoovDYjrL",
           "checksum": "9e2fb569b7c2e3fe3b68d08b010e7a34",
           "type": "projectModule"
         },
@@ -104,12 +99,12 @@
         {
           "type": "renderModule",
           "assetId": "RTgzZsWgn5Ix",
-          "checksum": "462291ec225a93ddfffb3d7baa093b2d"
+          "checksum": "7b74d452717275b356fee8718987bdb8"
         },
         {
           "type": "cssRules",
           "assetId": "RTgzZsWgn5Ix",
-          "checksum": "462291ec225a93ddfffb3d7baa093b2d"
+          "checksum": "7b74d452717275b356fee8718987bdb8"
         },
         {
           "type": "renderModule",
@@ -340,6 +335,11 @@
           "type": "icon",
           "assetId": "NpWDylI1yYb3",
           "checksum": "d10bd2aa02f93bb7b1737cbb235fba54"
+        },
+        {
+          "assetId": "d1ZYgxyNNzsujdoovDYjrL",
+          "type": "projectCss",
+          "checksum": "cc61961f851208ae319fab8c6041013f"
         }
       ],
       "codegenVersion": "0.0.3"
