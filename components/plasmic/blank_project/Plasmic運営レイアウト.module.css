@@ -1,0 +1,87 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  color: rgb(241, 238, 230);
+  font-family: "Arial";
+  background: rgb(12, 18, 32);
+  position: relative;
+  grid-column-start: 1 !important;
+  grid-column-end: -1 !important;
+}
+.運営サイドバー:global(.__wab_instance) {
+  flex-shrink: 0;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  min-width: 0px;
+  height: 100%;
+  overflow-y: auto;
+}
+.freeBox {
+  display: flex;
+  flex-direction: column;
+  max-width: 1440px;
+  row-gap: 24px;
+  padding: 32px;
+  margin: 0px auto;
+}
+.freeBox___0QkHp {
+  animation: none;
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+.freeBox__iCvGg {
+  animation: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: rgb(198, 174, 119);
+}
+.span___2V8F {
+  animation: none;
+}
+.freeBox__cjWTb {
+  animation: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 32px;
+  font-weight: 900;
+}
+.span__g9Wu0 {
+  animation: none;
+}
+.freeBox__c6Ykv {
+  animation: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: rgb(137, 150, 171);
+}
+.span___9ZT9X {
+  animation: none;
+}
+.freeBox__dufY6 {
+  animation: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  color: rgb(137, 150, 171);
+  font-size: 13px;
+  border-radius: 4px;
+  border: 1px dashed rgb(53, 64, 82);
+}
+.span__wsPqy {
+  animation: none;
+}

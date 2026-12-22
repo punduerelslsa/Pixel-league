@@ -59,13 +59,13 @@ import {
   useGlobalActions
 } from "@plasmicapp/react-web/lib/host";
 
-import メインページレイアウト from "../../\u30E1\u30A4\u30F3\u30DA\u30FC\u30B8\u30EC\u30A4\u30A2\u30A6\u30C8"; // plasmic-import: KziQz-DYMLR4/component
+import 運営ダッシュボード2 from "../../\u904B\u55B6\u30C0\u30C3\u30B7\u30E5\u30DC\u30FC\u30C92"; // plasmic-import: 4nZWGQJWjE-1/component
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/styleTokensProvider
 
 import "@plasmicapp/react-web/lib/plasmic.css";
 
-import sty from "./Plasmic管理者ログイン.module.css"; // plasmic-import: y1dfVcRHSZHP/css
+import sty from "./Plasmic運営ダッシュボード.module.css"; // plasmic-import: y1dfVcRHSZHP/css
 
 const emptyProxy: any = new Proxy(() => "", {
   get(_, prop) {
@@ -100,21 +100,22 @@ export function generateDynamicMetadata($q: any, $ctx: PageCtx) {
 
 createPlasmicElementProxy;
 
-export type Plasmic管理者ログイン__VariantMembers = {};
-export type Plasmic管理者ログイン__VariantsArgs = {};
-type VariantPropType = keyof Plasmic管理者ログイン__VariantsArgs;
-export const Plasmic管理者ログイン__VariantProps = new Array<VariantPropType>();
+export type Plasmic運営ダッシュボード__VariantMembers = {};
+export type Plasmic運営ダッシュボード__VariantsArgs = {};
+type VariantPropType = keyof Plasmic運営ダッシュボード__VariantsArgs;
+export const Plasmic運営ダッシュボード__VariantProps =
+  new Array<VariantPropType>();
 
-export type Plasmic管理者ログイン__ArgsType = {};
-type ArgPropType = keyof Plasmic管理者ログイン__ArgsType;
-export const Plasmic管理者ログイン__ArgProps = new Array<ArgPropType>();
+export type Plasmic運営ダッシュボード__ArgsType = {};
+type ArgPropType = keyof Plasmic運営ダッシュボード__ArgsType;
+export const Plasmic運営ダッシュボード__ArgProps = new Array<ArgPropType>();
 
-export type Plasmic管理者ログイン__OverridesType = {
+export type Plasmic運営ダッシュボード__OverridesType = {
   root?: Flex__<"div">;
-  メインページレイアウト?: Flex__<typeof メインページレイアウト>;
+  運営ダッシュボード2?: Flex__<typeof 運営ダッシュボード2>;
 };
 
-export interface Default管理者ログインProps {}
+export interface Default運営ダッシュボードProps {}
 
 const $$ = {};
 
@@ -125,10 +126,10 @@ function useNextRouter() {
   return undefined;
 }
 
-function Plasmic管理者ログイン__RenderFunc(props: {
-  variants: Plasmic管理者ログイン__VariantsArgs;
-  args: Plasmic管理者ログイン__ArgsType;
-  overrides: Plasmic管理者ログイン__OverridesType;
+function Plasmic運営ダッシュボード__RenderFunc(props: {
+  variants: Plasmic運営ダッシュボード__VariantsArgs;
+  args: Plasmic運営ダッシュボード__ArgsType;
+  overrides: Plasmic運営ダッシュボード__OverridesType;
   forNode?: string;
 }) {
   const { variants, overrides, forNode } = props;
@@ -187,13 +188,12 @@ function Plasmic管理者ログイン__RenderFunc(props: {
             sty.root
           )}
         >
-          <メインページレイアウト
+          <運営ダッシュボード2
             data-plasmic-name={
-              "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
+              "\u904b\u55b6\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c92"
             }
-            data-plasmic-override={overrides.メインページレイアウト}
-            className={classNames("__wab_instance", sty.メインページレイアウト)}
-            content={null}
+            data-plasmic-override={overrides.運営ダッシュボード2}
+            className={classNames("__wab_instance", sty.運営ダッシュボード2)}
           />
         </div>
       </div>
@@ -202,12 +202,9 @@ function Plasmic管理者ログイン__RenderFunc(props: {
 }
 
 const PlasmicDescendants = {
-  root: [
-    "root",
-    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
-  ],
-  メインページレイアウト: [
-    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
+  root: ["root", "\u904b\u55b6\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c92"],
+  運営ダッシュボード2: [
+    "\u904b\u55b6\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c92"
   ]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
@@ -215,25 +212,25 @@ type DescendantsType<T extends NodeNameType> =
   (typeof PlasmicDescendants)[T][number];
 type NodeDefaultElementType = {
   root: "div";
-  メインページレイアウト: typeof メインページレイアウト;
+  運営ダッシュボード2: typeof 運営ダッシュボード2;
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
 type NodeOverridesType<T extends NodeNameType> = Pick<
-  Plasmic管理者ログイン__OverridesType,
+  Plasmic運営ダッシュボード__OverridesType,
   DescendantsType<T>
 >;
 type NodeComponentProps<T extends NodeNameType> =
   // Explicitly specify variants, args, and overrides as objects
   {
-    variants?: Plasmic管理者ログイン__VariantsArgs;
-    args?: Plasmic管理者ログイン__ArgsType;
+    variants?: Plasmic運営ダッシュボード__VariantsArgs;
+    args?: Plasmic運営ダッシュボード__ArgsType;
     overrides?: NodeOverridesType<T>;
   } &
     // Specify variants directly as props
-    Omit<Plasmic管理者ログイン__VariantsArgs, ReservedPropsType> &
+    Omit<Plasmic運営ダッシュボード__VariantsArgs, ReservedPropsType> &
     // Specify args directly as props
-    Omit<Plasmic管理者ログイン__ArgsType, ReservedPropsType> &
+    Omit<Plasmic運営ダッシュボード__ArgsType, ReservedPropsType> &
     // Specify overrides for each element directly as props
     Omit<
       NodeOverridesType<T>,
@@ -255,12 +252,12 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
         deriveRenderOpts(props, {
           name: nodeName,
           descendantNames: PlasmicDescendants[nodeName],
-          internalArgPropNames: Plasmic管理者ログイン__ArgProps,
-          internalVariantPropNames: Plasmic管理者ログイン__VariantProps
+          internalArgPropNames: Plasmic運営ダッシュボード__ArgProps,
+          internalVariantPropNames: Plasmic運営ダッシュボード__VariantProps
         }),
       [props, nodeName]
     );
-    return Plasmic管理者ログイン__RenderFunc({
+    return Plasmic運営ダッシュボード__RenderFunc({
       variants,
       args,
       overrides,
@@ -268,25 +265,26 @@ function makeNodeComponent<NodeName extends NodeNameType>(nodeName: NodeName) {
     });
   };
   if (nodeName === "root") {
-    func.displayName = "Plasmic\u7ba1\u7406\u8005\u30ed\u30b0\u30a4\u30f3";
+    func.displayName =
+      "Plasmic\u904b\u55b6\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c9";
   } else {
-    func.displayName = `Plasmic管理者ログイン.${nodeName}`;
+    func.displayName = `Plasmic運営ダッシュボード.${nodeName}`;
   }
   return func;
 }
 
-export const Plasmic管理者ログイン = Object.assign(
-  // Top-level Plasmic管理者ログイン renders the root element
+export const Plasmic運営ダッシュボード = Object.assign(
+  // Top-level Plasmic運営ダッシュボード renders the root element
   makeNodeComponent("root"),
   {
     // Helper components rendering sub-elements
-    メインページレイアウト: makeNodeComponent(
-      "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
+    運営ダッシュボード2: makeNodeComponent(
+      "\u904b\u55b6\u30c0\u30c3\u30b7\u30e5\u30dc\u30fc\u30c92"
     ),
 
-    // Metadata about props expected for Plasmic管理者ログイン
-    internalVariantProps: Plasmic管理者ログイン__VariantProps,
-    internalArgProps: Plasmic管理者ログイン__ArgProps,
+    // Metadata about props expected for Plasmic運営ダッシュボード
+    internalVariantProps: Plasmic運営ダッシュボード__VariantProps,
+    internalArgProps: Plasmic運営ダッシュボード__ArgProps,
 
     pageMetadata: generateDynamicMetadata(wrapQueriesWithLoadingProxy({}), {
       pageRoute: "/admin/login",
@@ -297,5 +295,5 @@ export const Plasmic管理者ログイン = Object.assign(
   }
 );
 
-export default Plasmic管理者ログイン;
+export default Plasmic運営ダッシュボード;
 /* prettier-ignore-end */

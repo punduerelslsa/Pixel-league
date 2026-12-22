@@ -1,0 +1,40 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  background: rgb(21, 31, 50);
+  position: relative;
+  border-radius: 4px;
+  border: 1px solid rgb(53, 64, 82);
+}
+.freeBox__aCLf {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgb(53, 64, 82);
+}
+.freeBox__gINx7 {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 700;
+}
+.link {
+  font-size: 12px;
+  color: rgb(198, 174, 119);
+}
+.freeBox__bF1At {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  padding: 24px;
+}
+.freeBox__vfu5T {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: rgb(137, 150, 171);
+}

@@ -135,20 +135,6 @@
           "path": "/entry"
         },
         {
-          "id": "y1dfVcRHSZHP",
-          "name": "管理者ログイン",
-          "type": "managed",
-          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
-          "renderModuleFilePath": "plasmic/blank_project/Plasmic管理者ログイン.tsx",
-          "importSpec": {
-            "modulePath": "../pages/admin/login.tsx"
-          },
-          "cssFilePath": "plasmic/blank_project/Plasmic管理者ログイン.module.css",
-          "scheme": "blackbox",
-          "componentType": "page",
-          "path": "/admin/login"
-        },
-        {
           "id": "g-DWOV4WOMG-",
           "name": "カウントダウン",
           "type": "managed",
@@ -384,6 +370,124 @@
           "scheme": "blackbox",
           "componentType": "page",
           "path": "/matches"
+        },
+        {
+          "id": "y1dfVcRHSZHP",
+          "name": "運営ダッシュボード",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営ダッシュボード.tsx",
+          "importSpec": {
+            "modulePath": "../pages/admin/login.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営ダッシュボード.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/admin/login"
+        },
+        {
+          "id": "IkMPFO1hR1y8",
+          "name": "運営サイドバー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営サイドバー.tsx",
+          "importSpec": {
+            "modulePath": "運営サイドバー.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営サイドバー.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "JIaFGG107M3F",
+          "name": "運営ヘッダー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営ヘッダー.tsx",
+          "importSpec": {
+            "modulePath": "運営ヘッダー.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営ヘッダー.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "tc6UrqSmfpC5",
+          "name": "運営レイアウト",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営レイアウト.tsx",
+          "importSpec": {
+            "modulePath": "運営レイアウト.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営レイアウト.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "u173PUMs-UQK",
+          "name": "運営シーズン管理",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営シーズン管理.tsx",
+          "importSpec": {
+            "modulePath": "運営シーズン管理.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営シーズン管理.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "7SddxLcbBVwk",
+          "name": "運営管理項目",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営管理項目.tsx",
+          "importSpec": {
+            "modulePath": "運営管理項目.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営管理項目.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "eRfnUbViwpcN",
+          "name": "運営承認待ちエントリー",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営承認待ちエントリー.tsx",
+          "importSpec": {
+            "modulePath": "運営承認待ちエントリー.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営承認待ちエントリー.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "YnHvbqVet0al",
+          "name": "運営試合予定",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営試合予定.tsx",
+          "importSpec": {
+            "modulePath": "運営試合予定.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営試合予定.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "4nZWGQJWjE-1",
+          "name": "運営ダッシュボード2",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営ダッシュボード2.tsx",
+          "importSpec": {
+            "modulePath": "運営ダッシュボード2.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営ダッシュボード2.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [

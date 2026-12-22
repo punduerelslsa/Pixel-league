@@ -206,7 +206,7 @@ function Plasmicメインページレイアウト__RenderFunc(props: {
                           sty.span___8Jxof
                         )}
                       >
-                        {"PIXEL PUB PRESENTS"}
+                        {"League of Legends"}
                       </span>
                     </div>
                     <h1
@@ -1403,9 +1403,7 @@ function Plasmicメインページレイアウト__RenderFunc(props: {
                       sty.span__oPv9Z
                     )}
                   >
-                    {
-                      "\u203b \u30c7\u30b6\u30a4\u30f3\u78ba\u8a8d\u7528\u306e\u4eee\u30c7\u30fc\u30bf\u3067\u3059\u3002"
-                    }
+                    {""}
                   </span>
                 </div>
               </React.Fragment>
