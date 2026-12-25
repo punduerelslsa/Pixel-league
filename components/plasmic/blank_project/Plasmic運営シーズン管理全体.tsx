@@ -62,6 +62,7 @@ import {
 import 運営レイアウト from "../../\u904B\u55B6\u30EC\u30A4\u30A2\u30A6\u30C8"; // plasmic-import: tc6UrqSmfpC5/component
 import 現在のシーズンカード from "../../\u73FE\u5728\u306E\u30B7\u30FC\u30BA\u30F3\u30AB\u30FC\u30C9"; // plasmic-import: D6azd66fsMuw/component
 import シーズン一覧データ from "../../\u30B7\u30FC\u30BA\u30F3\u4E00\u89A7\u30C7\u30FC\u30BF"; // plasmic-import: XoDL1K1cKOcz/component
+import シーズン編集フォーム from "../../\u30B7\u30FC\u30BA\u30F3\u7DE8\u96C6\u30D5\u30A9\u30FC\u30E0"; // plasmic-import: J4W5-LqssB7d/component
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/styleTokensProvider
 
@@ -88,6 +89,8 @@ export type Plasmic運営シーズン管理全体__OverridesType = {
   button?: Flex__<"button">;
   現在のシーズンカード?: Flex__<typeof 現在のシーズンカード>;
   シーズン一覧データ?: Flex__<typeof シーズン一覧データ>;
+  seasonModal?: Flex__<"div">;
+  シーズン編集フォーム?: Flex__<typeof シーズン編集フォーム>;
 };
 
 export interface Default運営シーズン管理全体Props {
@@ -159,6 +162,62 @@ function Plasmic運営シーズン管理全体__RenderFunc(props: {
   const $ctx = useDataEnv?.() || {};
   const refsRef = React.useRef({});
   const $refs = refsRef.current;
+
+  const stateSpecs: Parameters<typeof useDollarState>[0] = React.useMemo(
+    () => [
+      {
+        path: "isModalOpen",
+        type: "private",
+        variableType: "boolean",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => false
+      },
+      {
+        path: "modalMode",
+        type: "private",
+        variableType: "text",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => "create"
+      },
+      {
+        path: "selectedSeasonId",
+        type: "private",
+        variableType: "number",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => 0
+      },
+      {
+        path: "シーズン編集フォーム.value",
+        type: "private",
+        variableType: "text",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
+      },
+      {
+        path: "シーズン編集フォーム.value",
+        type: "private",
+        variableType: "text",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
+      },
+      {
+        path: "シーズン編集フォーム.value",
+        type: "private",
+        variableType: "text",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
+      },
+      {
+        path: "シーズン編集フォーム.formStatus2",
+        type: "private",
+        variableType: "text",
+        initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
+      }
+    ],
+    [$props, $ctx, $refs]
+  );
+
+  const $state = useDollarState(stateSpecs, {
+    $props,
+    $ctx,
+    $queries: {},
+    $q: {},
+    $refs
+  });
 
   const styleTokensClassNames = _useStyleTokens();
 
@@ -232,6 +291,97 @@ function Plasmic運営シーズン管理全体__RenderFunc(props: {
             data-plasmic-name={"button"}
             data-plasmic-override={overrides.button}
             className={classNames("all", "button", "button__d1ZYg", sty.button)}
+            onClick={async event => {
+              const $steps = {};
+
+              $steps["updateIsModalOpen2"] = true
+                ? (() => {
+                    const actionArgs = {
+                      variable: {
+                        objRoot: $state,
+                        variablePath: ["modalMode"]
+                      },
+                      operation: 0,
+                      value: "create"
+                    };
+                    return (({ variable, value, startIndex, deleteCount }) => {
+                      if (!variable) {
+                        return;
+                      }
+                      const { objRoot, variablePath } = variable;
+
+                      $stateSet(objRoot, variablePath, value);
+                      return value;
+                    })?.apply(null, [actionArgs]);
+                  })()
+                : undefined;
+              if (
+                $steps["updateIsModalOpen2"] != null &&
+                typeof $steps["updateIsModalOpen2"] === "object" &&
+                typeof $steps["updateIsModalOpen2"].then === "function"
+              ) {
+                $steps["updateIsModalOpen2"] =
+                  await $steps["updateIsModalOpen2"];
+              }
+
+              $steps["updateIsModalOpen3"] = true
+                ? (() => {
+                    const actionArgs = {
+                      variable: {
+                        objRoot: $state,
+                        variablePath: ["selectedSeasonId"]
+                      },
+                      operation: 1
+                    };
+                    return (({ variable, value, startIndex, deleteCount }) => {
+                      if (!variable) {
+                        return;
+                      }
+                      const { objRoot, variablePath } = variable;
+
+                      $stateSet(objRoot, variablePath, undefined);
+                      return undefined;
+                    })?.apply(null, [actionArgs]);
+                  })()
+                : undefined;
+              if (
+                $steps["updateIsModalOpen3"] != null &&
+                typeof $steps["updateIsModalOpen3"] === "object" &&
+                typeof $steps["updateIsModalOpen3"].then === "function"
+              ) {
+                $steps["updateIsModalOpen3"] =
+                  await $steps["updateIsModalOpen3"];
+              }
+
+              $steps["updateIsModalOpen"] = true
+                ? (() => {
+                    const actionArgs = {
+                      variable: {
+                        objRoot: $state,
+                        variablePath: ["isModalOpen"]
+                      },
+                      operation: 0,
+                      value: true
+                    };
+                    return (({ variable, value, startIndex, deleteCount }) => {
+                      if (!variable) {
+                        return;
+                      }
+                      const { objRoot, variablePath } = variable;
+
+                      $stateSet(objRoot, variablePath, value);
+                      return value;
+                    })?.apply(null, [actionArgs]);
+                  })()
+                : undefined;
+              if (
+                $steps["updateIsModalOpen"] != null &&
+                typeof $steps["updateIsModalOpen"] === "object" &&
+                typeof $steps["updateIsModalOpen"].then === "function"
+              ) {
+                $steps["updateIsModalOpen"] = await $steps["updateIsModalOpen"];
+              }
+            }}
             style={{ borderImage: "none" }}
             type={"button"}
           >
@@ -254,6 +404,97 @@ function Plasmic運営シーズン管理全体__RenderFunc(props: {
           }
           data-plasmic-override={overrides.現在のシーズンカード}
           className={classNames("__wab_instance", sty.現在のシーズンカード)}
+          onEdit={async () => {
+            const $steps = {};
+
+            $steps["updateModalMode"] = true
+              ? (() => {
+                  const actionArgs = {
+                    variable: {
+                      objRoot: $state,
+                      variablePath: ["modalMode"]
+                    },
+                    operation: 0,
+                    value: "edit"
+                  };
+                  return (({ variable, value, startIndex, deleteCount }) => {
+                    if (!variable) {
+                      return;
+                    }
+                    const { objRoot, variablePath } = variable;
+
+                    $stateSet(objRoot, variablePath, value);
+                    return value;
+                  })?.apply(null, [actionArgs]);
+                })()
+              : undefined;
+            if (
+              $steps["updateModalMode"] != null &&
+              typeof $steps["updateModalMode"] === "object" &&
+              typeof $steps["updateModalMode"].then === "function"
+            ) {
+              $steps["updateModalMode"] = await $steps["updateModalMode"];
+            }
+
+            $steps["updateSelectedSeasonId"] = true
+              ? (() => {
+                  const actionArgs = {
+                    variable: {
+                      objRoot: $state,
+                      variablePath: ["selectedSeasonId"]
+                    },
+                    operation: 0,
+                    value: $props.seasonData.current_season.id
+                  };
+                  return (({ variable, value, startIndex, deleteCount }) => {
+                    if (!variable) {
+                      return;
+                    }
+                    const { objRoot, variablePath } = variable;
+
+                    $stateSet(objRoot, variablePath, value);
+                    return value;
+                  })?.apply(null, [actionArgs]);
+                })()
+              : undefined;
+            if (
+              $steps["updateSelectedSeasonId"] != null &&
+              typeof $steps["updateSelectedSeasonId"] === "object" &&
+              typeof $steps["updateSelectedSeasonId"].then === "function"
+            ) {
+              $steps["updateSelectedSeasonId"] =
+                await $steps["updateSelectedSeasonId"];
+            }
+
+            $steps["updateIsModalOpen"] = true
+              ? (() => {
+                  const actionArgs = {
+                    variable: {
+                      objRoot: $state,
+                      variablePath: ["isModalOpen"]
+                    },
+                    operation: 0,
+                    value: true
+                  };
+                  return (({ variable, value, startIndex, deleteCount }) => {
+                    if (!variable) {
+                      return;
+                    }
+                    const { objRoot, variablePath } = variable;
+
+                    $stateSet(objRoot, variablePath, value);
+                    return value;
+                  })?.apply(null, [actionArgs]);
+                })()
+              : undefined;
+            if (
+              $steps["updateIsModalOpen"] != null &&
+              typeof $steps["updateIsModalOpen"] === "object" &&
+              typeof $steps["updateIsModalOpen"].then === "function"
+            ) {
+              $steps["updateIsModalOpen"] = await $steps["updateIsModalOpen"];
+            }
+          }}
           seasonName={"Season 01"}
         />
 
@@ -409,6 +650,113 @@ function Plasmic運営シーズン管理全体__RenderFunc(props: {
                   }
                 })()}
                 key={index}
+                onEdit={async () => {
+                  const $steps = {};
+
+                  $steps["updateModalMode"] = true
+                    ? (() => {
+                        const actionArgs = {
+                          variable: {
+                            objRoot: $state,
+                            variablePath: ["modalMode"]
+                          },
+                          operation: 0,
+                          value: "edit"
+                        };
+                        return (({
+                          variable,
+                          value,
+                          startIndex,
+                          deleteCount
+                        }) => {
+                          if (!variable) {
+                            return;
+                          }
+                          const { objRoot, variablePath } = variable;
+
+                          $stateSet(objRoot, variablePath, value);
+                          return value;
+                        })?.apply(null, [actionArgs]);
+                      })()
+                    : undefined;
+                  if (
+                    $steps["updateModalMode"] != null &&
+                    typeof $steps["updateModalMode"] === "object" &&
+                    typeof $steps["updateModalMode"].then === "function"
+                  ) {
+                    $steps["updateModalMode"] = await $steps["updateModalMode"];
+                  }
+
+                  $steps["updateSelectedSeasonId"] = true
+                    ? (() => {
+                        const actionArgs = {
+                          variable: {
+                            objRoot: $state,
+                            variablePath: ["selectedSeasonId"]
+                          },
+                          operation: 0,
+                          value: season.id
+                        };
+                        return (({
+                          variable,
+                          value,
+                          startIndex,
+                          deleteCount
+                        }) => {
+                          if (!variable) {
+                            return;
+                          }
+                          const { objRoot, variablePath } = variable;
+
+                          $stateSet(objRoot, variablePath, value);
+                          return value;
+                        })?.apply(null, [actionArgs]);
+                      })()
+                    : undefined;
+                  if (
+                    $steps["updateSelectedSeasonId"] != null &&
+                    typeof $steps["updateSelectedSeasonId"] === "object" &&
+                    typeof $steps["updateSelectedSeasonId"].then === "function"
+                  ) {
+                    $steps["updateSelectedSeasonId"] =
+                      await $steps["updateSelectedSeasonId"];
+                  }
+
+                  $steps["updateIsModalOpen"] = true
+                    ? (() => {
+                        const actionArgs = {
+                          variable: {
+                            objRoot: $state,
+                            variablePath: ["isModalOpen"]
+                          },
+                          operation: 0,
+                          value: true
+                        };
+                        return (({
+                          variable,
+                          value,
+                          startIndex,
+                          deleteCount
+                        }) => {
+                          if (!variable) {
+                            return;
+                          }
+                          const { objRoot, variablePath } = variable;
+
+                          $stateSet(objRoot, variablePath, value);
+                          return value;
+                        })?.apply(null, [actionArgs]);
+                      })()
+                    : undefined;
+                  if (
+                    $steps["updateIsModalOpen"] != null &&
+                    typeof $steps["updateIsModalOpen"] === "object" &&
+                    typeof $steps["updateIsModalOpen"].then === "function"
+                  ) {
+                    $steps["updateIsModalOpen"] =
+                      await $steps["updateIsModalOpen"];
+                  }
+                }}
                 seasonId={(() => {
                   try {
                     return season.id;
@@ -516,6 +864,142 @@ function Plasmic運営シーズン管理全体__RenderFunc(props: {
           </span>
         </div>
       </div>
+      {(() => {
+        try {
+          return $state.isModalOpen;
+        } catch (e) {
+          if (
+            e instanceof TypeError ||
+            e?.plasmicType === "PlasmicUndefinedDataError"
+          ) {
+            return true;
+          }
+          throw e;
+        }
+      })() ? (
+        <div
+          data-plasmic-name={"seasonModal"}
+          data-plasmic-override={overrides.seasonModal}
+          className={classNames("all", sty.seasonModal)}
+        >
+          <div className={classNames("all", sty.freeBox__juPnL)}>
+            <シーズン編集フォーム
+              data-plasmic-name={
+                "\u30b7\u30fc\u30ba\u30f3\u7de8\u96c6\u30d5\u30a9\u30fc\u30e0"
+              }
+              data-plasmic-override={overrides.シーズン編集フォーム}
+              className={classNames("__wab_instance", sty.シーズン編集フォーム)}
+              mode={(() => {
+                try {
+                  return $state.modalMode;
+                } catch (e) {
+                  if (
+                    e instanceof TypeError ||
+                    e?.plasmicType === "PlasmicUndefinedDataError"
+                  ) {
+                    return undefined;
+                  }
+                  throw e;
+                }
+              })()}
+              onCancel={async () => {
+                const $steps = {};
+
+                $steps["updateIsModalOpen"] = true
+                  ? (() => {
+                      const actionArgs = {
+                        variable: {
+                          objRoot: $state,
+                          variablePath: ["isModalOpen"]
+                        },
+                        operation: 0
+                      };
+                      return (({
+                        variable,
+                        value,
+                        startIndex,
+                        deleteCount
+                      }) => {
+                        if (!variable) {
+                          return;
+                        }
+                        const { objRoot, variablePath } = variable;
+
+                        $stateSet(objRoot, variablePath, value);
+                        return value;
+                      })?.apply(null, [actionArgs]);
+                    })()
+                  : undefined;
+                if (
+                  $steps["updateIsModalOpen"] != null &&
+                  typeof $steps["updateIsModalOpen"] === "object" &&
+                  typeof $steps["updateIsModalOpen"].then === "function"
+                ) {
+                  $steps["updateIsModalOpen"] =
+                    await $steps["updateIsModalOpen"];
+                }
+              }}
+              onFormEndDateChange={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, [
+                  "シーズン編集フォーム",
+                  "value"
+                ]).apply(null, eventArgs);
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
+              onFormNameChange={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, [
+                  "シーズン編集フォーム",
+                  "value"
+                ]).apply(null, eventArgs);
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
+              onFormStartDateChange={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, [
+                  "シーズン編集フォーム",
+                  "value"
+                ]).apply(null, eventArgs);
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
+              onFormStatusChange2={async (...eventArgs: any) => {
+                generateStateOnChangeProp($state, [
+                  "シーズン編集フォーム",
+                  "formStatus2"
+                ]).apply(null, eventArgs);
+
+                if (
+                  eventArgs.length > 1 &&
+                  eventArgs[1] &&
+                  eventArgs[1]._plasmic_state_init_
+                ) {
+                  return;
+                }
+              }}
+              seasonId={$state.selectedSeasonId}
+            />
+          </div>
+        </div>
+      ) : null}
     </運営レイアウト>
   ) as React.ReactElement | null;
 }
@@ -525,13 +1009,24 @@ const PlasmicDescendants = {
     "root",
     "button",
     "\u73fe\u5728\u306e\u30b7\u30fc\u30ba\u30f3\u30ab\u30fc\u30c9",
-    "\u30b7\u30fc\u30ba\u30f3\u4e00\u89a7\u30c7\u30fc\u30bf"
+    "\u30b7\u30fc\u30ba\u30f3\u4e00\u89a7\u30c7\u30fc\u30bf",
+    "seasonModal",
+    "\u30b7\u30fc\u30ba\u30f3\u7de8\u96c6\u30d5\u30a9\u30fc\u30e0"
   ],
   button: ["button"],
   現在のシーズンカード: [
     "\u73fe\u5728\u306e\u30b7\u30fc\u30ba\u30f3\u30ab\u30fc\u30c9"
   ],
-  シーズン一覧データ: ["\u30b7\u30fc\u30ba\u30f3\u4e00\u89a7\u30c7\u30fc\u30bf"]
+  シーズン一覧データ: [
+    "\u30b7\u30fc\u30ba\u30f3\u4e00\u89a7\u30c7\u30fc\u30bf"
+  ],
+  seasonModal: [
+    "seasonModal",
+    "\u30b7\u30fc\u30ba\u30f3\u7de8\u96c6\u30d5\u30a9\u30fc\u30e0"
+  ],
+  シーズン編集フォーム: [
+    "\u30b7\u30fc\u30ba\u30f3\u7de8\u96c6\u30d5\u30a9\u30fc\u30e0"
+  ]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
 type DescendantsType<T extends NodeNameType> =
@@ -541,6 +1036,8 @@ type NodeDefaultElementType = {
   button: "button";
   現在のシーズンカード: typeof 現在のシーズンカード;
   シーズン一覧データ: typeof シーズン一覧データ;
+  seasonModal: "div";
+  シーズン編集フォーム: typeof シーズン編集フォーム;
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
@@ -612,6 +1109,10 @@ export const Plasmic運営シーズン管理全体 = Object.assign(
     ),
     シーズン一覧データ: makeNodeComponent(
       "\u30b7\u30fc\u30ba\u30f3\u4e00\u89a7\u30c7\u30fc\u30bf"
+    ),
+    seasonModal: makeNodeComponent("seasonModal"),
+    シーズン編集フォーム: makeNodeComponent(
+      "\u30b7\u30fc\u30ba\u30f3\u7de8\u96c6\u30d5\u30a9\u30fc\u30e0"
     ),
 
     // Metadata about props expected for Plasmic運営シーズン管理全体

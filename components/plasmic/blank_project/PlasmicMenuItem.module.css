@@ -1,0 +1,57 @@
+.root:global(.__wab_instance) {
+  position: relative;
+  cursor: pointer;
+  color: var(--token-dpuGD1_PDAbo);
+  font-family: var(--token-cOkjwMt0vk_V);
+  font-size: var(--token-rKC-7RwfkKRZ);
+  line-height: var(--token-WNWewqcwUWyZ);
+  outline-style: none;
+  border-radius: var(--token-blP6FiEfW-5T);
+}
+.root[data-hovered][data-hovered]:global(.__wab_instance) {
+  background: var(--token-Qm9Z-NyRnldG);
+}
+.root[data-selected][data-selected]:global(.__wab_instance) {
+  background: var(--token-lSCyT5lKoiKG);
+}
+.root[data-disabled][data-disabled]:global(.__wab_instance) {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.root[data-focus-visible][data-focus-visible]:global(.__wab_instance) {
+  outline-style: solid;
+  outline-width: var(--token--ufJuSrZDe55);
+  outline-color: var(--token-RKdWe71HuvwZ);
+  outline-offset: 1px;
+}
+.freeBox__mkOOr {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  justify-content: flex-start;
+  align-items: flex-start;
+  column-gap: 2px;
+  row-gap: var(--token--ufJuSrZDe55);
+  min-width: 0;
+  padding: var(--token-929_1YqlY5VR) var(--token-RdMhZHVwWNWE);
+}
+.freeBox___2XsIz {
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: flex;
+  flex-direction: row;
+  min-width: 0;
+}
+.text__jJVbi {
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  color: var(--token-zgxdGL69x5Hs);
+  min-width: 0;
+}

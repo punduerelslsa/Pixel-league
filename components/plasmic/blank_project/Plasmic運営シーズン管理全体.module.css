@@ -166,3 +166,28 @@
   color: rgb(137, 150, 171);
   border-top: 1px solid rgb(53, 64, 82);
 }
+.seasonModal {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 24px;
+}
+.freeBox__juPnL {
+  display: flex;
+  flex-direction: column;
+  width: 520px;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.シーズン編集フォーム:global(.__wab_instance) {
+  max-width: 100%;
+}

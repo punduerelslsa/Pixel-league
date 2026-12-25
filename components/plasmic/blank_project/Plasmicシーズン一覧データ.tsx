@@ -80,6 +80,7 @@ export type Plasmicシーズン一覧データ__ArgsType = {
   startDate?: string;
   endDate?: string;
   status?: string;
+  onEdit?: () => void;
 };
 type ArgPropType = keyof Plasmicシーズン一覧データ__ArgsType;
 export const Plasmicシーズン一覧データ__ArgProps = new Array<ArgPropType>(
@@ -87,7 +88,8 @@ export const Plasmicシーズン一覧データ__ArgProps = new Array<ArgPropTyp
   "seasonName",
   "startDate",
   "endDate",
-  "status"
+  "status",
+  "onEdit"
 );
 
 export type Plasmicシーズン一覧データ__OverridesType = {
@@ -101,6 +103,7 @@ export interface Defaultシーズン一覧データProps {
   startDate?: string;
   endDate?: string;
   status?: string;
+  onEdit?: () => void;
   className?: string;
 }
 
@@ -289,6 +292,25 @@ function Plasmicシーズン一覧データ__RenderFunc(props: {
           data-plasmic-name={"button"}
           data-plasmic-override={overrides.button}
           className={classNames("all", "button", "button__d1ZYg", sty.button)}
+          onClick={async event => {
+            const $steps = {};
+
+            $steps["runOnEdit"] = true
+              ? (() => {
+                  const actionArgs = { eventRef: $props["onEdit"] };
+                  return (({ eventRef, args }) => {
+                    return eventRef?.(...(args ?? []));
+                  })?.apply(null, [actionArgs]);
+                })()
+              : undefined;
+            if (
+              $steps["runOnEdit"] != null &&
+              typeof $steps["runOnEdit"] === "object" &&
+              typeof $steps["runOnEdit"].then === "function"
+            ) {
+              $steps["runOnEdit"] = await $steps["runOnEdit"];
+            }
+          }}
           type={"button"}
         >
           <span
