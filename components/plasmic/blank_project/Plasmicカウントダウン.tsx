@@ -79,6 +79,11 @@ export const Plasmicカウントダウン__ArgProps = new Array<ArgPropType>();
 
 export type Plasmicカウントダウン__OverridesType = {
   root?: Flex__<"section">;
+  countdownTitle?: Flex__<"span">;
+  countdownDays?: Flex__<"span">;
+  countdownHours?: Flex__<"span">;
+  countdownMinutes?: Flex__<"span">;
+  countdownSeconds?: Flex__<"span">;
 };
 
 export interface DefaultカウントダウンProps {
@@ -156,12 +161,14 @@ function Plasmicカウントダウン__RenderFunc(props: {
       </div>
       <div className={classNames("all", sty.freeBox__nUibw)}>
         <span
+          data-plasmic-name={"countdownTitle"}
+          data-plasmic-override={overrides.countdownTitle}
           className={classNames(
             "all",
             "span",
             "span__d1ZYg",
             "__wab_text",
-            sty.span__a7Hm
+            sty.countdownTitle
           )}
         >
           {"\u958b\u4f1a\u5f0f\u307e\u3067\u3001\u3042\u3068"}
@@ -174,12 +181,14 @@ function Plasmicカウントダウン__RenderFunc(props: {
             style={{ fontVariantNumeric: "tabular-nums" }}
           >
             <span
+              data-plasmic-name={"countdownDays"}
+              data-plasmic-override={overrides.countdownDays}
               className={classNames(
                 "all",
                 "span",
                 "span__d1ZYg",
                 "__wab_text",
-                sty.span__lBO3
+                sty.countdownDays
               )}
             >
               {"12"}
@@ -218,12 +227,14 @@ function Plasmicカウントダウン__RenderFunc(props: {
             style={{ fontVariantNumeric: "tabular-nums" }}
           >
             <span
+              data-plasmic-name={"countdownHours"}
+              data-plasmic-override={overrides.countdownHours}
               className={classNames(
                 "all",
                 "span",
                 "span__d1ZYg",
                 "__wab_text",
-                sty.span__seeg3
+                sty.countdownHours
               )}
             >
               {"08"}
@@ -262,12 +273,14 @@ function Plasmicカウントダウン__RenderFunc(props: {
             style={{ fontVariantNumeric: "tabular-nums" }}
           >
             <span
+              data-plasmic-name={"countdownMinutes"}
+              data-plasmic-override={overrides.countdownMinutes}
               className={classNames(
                 "all",
                 "span",
                 "span__d1ZYg",
                 "__wab_text",
-                sty.span___10B47
+                sty.countdownMinutes
               )}
             >
               {"42"}
@@ -306,12 +319,14 @@ function Plasmicカウントダウン__RenderFunc(props: {
             style={{ fontVariantNumeric: "tabular-nums" }}
           >
             <span
+              data-plasmic-name={"countdownSeconds"}
+              data-plasmic-override={overrides.countdownSeconds}
               className={classNames(
                 "all",
                 "span",
                 "span__d1ZYg",
                 "__wab_text",
-                sty.span___5AQrE
+                sty.countdownSeconds
               )}
             >
               {"16"}
@@ -350,13 +365,30 @@ function Plasmicカウントダウン__RenderFunc(props: {
 }
 
 const PlasmicDescendants = {
-  root: ["root"]
+  root: [
+    "root",
+    "countdownTitle",
+    "countdownDays",
+    "countdownHours",
+    "countdownMinutes",
+    "countdownSeconds"
+  ],
+  countdownTitle: ["countdownTitle"],
+  countdownDays: ["countdownDays"],
+  countdownHours: ["countdownHours"],
+  countdownMinutes: ["countdownMinutes"],
+  countdownSeconds: ["countdownSeconds"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
 type DescendantsType<T extends NodeNameType> =
   (typeof PlasmicDescendants)[T][number];
 type NodeDefaultElementType = {
   root: "section";
+  countdownTitle: "span";
+  countdownDays: "span";
+  countdownHours: "span";
+  countdownMinutes: "span";
+  countdownSeconds: "span";
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
@@ -421,6 +453,11 @@ export const Plasmicカウントダウン = Object.assign(
   makeNodeComponent("root"),
   {
     // Helper components rendering sub-elements
+    countdownTitle: makeNodeComponent("countdownTitle"),
+    countdownDays: makeNodeComponent("countdownDays"),
+    countdownHours: makeNodeComponent("countdownHours"),
+    countdownMinutes: makeNodeComponent("countdownMinutes"),
+    countdownSeconds: makeNodeComponent("countdownSeconds"),
 
     // Metadata about props expected for Plasmicカウントダウン
     internalVariantProps: Plasmicカウントダウン__VariantProps,

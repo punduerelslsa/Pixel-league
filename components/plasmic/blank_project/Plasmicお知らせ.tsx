@@ -151,7 +151,7 @@ function Plasmicお知らせ__RenderFunc(props: {
             sty.span__wzD6B
           )}
         >
-          {"2027.01.05"}
+          {"2026/12/25"}
         </span>
       </div>
       <div className={classNames("all", sty.freeBox__ibfAf)}>
@@ -164,7 +164,7 @@ function Plasmicお知らせ__RenderFunc(props: {
             sty.span__bfKi7
           )}
         >
-          {"Season 01 \u30a8\u30f3\u30c8\u30ea\u30fc\u53d7\u4ed8\u958b\u59cb"}
+          {"\u30a8\u30f3\u30c8\u30ea\u30fc\u53d7\u4ed8\u958b\u59cb"}
         </span>
       </div>
       <div className={classNames("all", sty.freeBox__bfQFk)}>

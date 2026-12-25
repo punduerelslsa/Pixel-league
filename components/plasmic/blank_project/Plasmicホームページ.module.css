@@ -403,61 +403,6 @@
   font-size: 13px;
   color: rgb(137, 150, 171);
 }
-.freeBox___7Oziq {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  column-gap: 24px;
-  padding: 20px 8px;
-  border-top: 1px solid rgb(48, 58, 75);
-}
-.freeBox__ixvJa {
-  display: flex;
-  flex-direction: column;
-  color: rgb(198, 174, 119);
-  font-size: 12px;
-}
-.freeBox___3TVMm {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-basis: 0%;
-  font-size: 14px;
-}
-.freeBox__f2Vea {
-  display: flex;
-  flex-direction: column;
-  color: rgb(137, 150, 171);
-}
-.freeBox__qlMk0 {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  column-gap: 24px;
-  padding: 20px 8px;
-  border-top: 1px solid rgb(48, 58, 75);
-  border-bottom: 1px solid rgb(48, 58, 75);
-}
-.freeBox__ri3E {
-  display: flex;
-  flex-direction: column;
-  color: rgb(198, 174, 119);
-  font-size: 12px;
-}
-.freeBox__fSii1 {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-basis: 0%;
-  font-size: 14px;
-}
-.freeBox__h6L0W {
-  display: flex;
-  flex-direction: column;
-  color: rgb(137, 150, 171);
-}
 .footer {
   display: flex;
   flex-direction: column;

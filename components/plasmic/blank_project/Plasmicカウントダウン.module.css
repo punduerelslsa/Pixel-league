@@ -27,7 +27,7 @@
   font-weight: 700;
   text-align: center;
 }
-.span__a7Hm {
+.countdownTitle {
   color: #ffffff;
 }
 .freeBox__iNlZk {
@@ -55,7 +55,7 @@
   font-weight: 800;
   line-height: 1;
 }
-.span__lBO3 {
+.countdownDays {
   color: #ffffff;
 }
 .freeBox__idmcR {
@@ -88,7 +88,7 @@
   font-weight: 800;
   line-height: 1;
 }
-.span__seeg3 {
+.countdownHours {
   color: #ffffff;
 }
 .freeBox__iW5U4 {
@@ -121,7 +121,7 @@
   font-weight: 800;
   line-height: 1;
 }
-.span___10B47 {
+.countdownMinutes {
   color: #ffffff;
 }
 .freeBox__k4S0A {
@@ -154,7 +154,7 @@
   font-weight: 800;
   line-height: 1;
 }
-.span___5AQrE {
+.countdownSeconds {
   color: #ffffff;
 }
 .freeBox__x1I9K {
