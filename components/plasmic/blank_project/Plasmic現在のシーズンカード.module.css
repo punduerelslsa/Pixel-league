@@ -1,0 +1,126 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 3px;
+  border-top-color: rgb(53, 64, 82);
+  border-right-color: rgb(53, 64, 82);
+  border-bottom-color: rgb(53, 64, 82);
+  border-left-color: rgb(198, 174, 119);
+  row-gap: 20px;
+  background: rgb(21, 31, 50);
+  position: relative;
+  border-radius: 4px;
+  padding: 24px;
+  border-style: solid;
+}
+.freeBox__lzdBx {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgb(137, 150, 171);
+}
+.freeBox__g7382 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.freeBox__jUmm3 {
+  display: flex;
+  flex-direction: column;
+  font-size: 32px;
+  font-weight: 800;
+}
+.span__hzO {
+  color: #ffffff;
+}
+.freeBox__doo5H {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(198, 174, 119);
+  background: rgba(198, 174, 119, 0.1);
+  border-radius: 4px;
+  padding: 8px 12px;
+  border: 1px solid rgba(198, 174, 119, 0.25);
+}
+.freeBox___0L7N9 {
+  display: flex;
+  flex-direction: column;
+  height: 1px;
+  background: rgb(53, 64, 82);
+  flex-shrink: 0;
+}
+.freeBox__m0R6F {
+  display: flex;
+  flex-direction: row;
+  column-gap: 48px;
+}
+.freeBox__cExy {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  row-gap: 8px;
+}
+.freeBox__i0TNd {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: rgb(137, 150, 171);
+}
+.freeBox__a3DA6 {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-weight: 700;
+}
+.span___1OE06 {
+  color: #ffffff;
+}
+.freeBox__kiuco {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  row-gap: 8px;
+}
+.freeBox__lEgPs {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: rgb(137, 150, 171);
+}
+.freeBox___6LhrW {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-weight: 700;
+}
+.span__lppd0 {
+  color: #ffffff;
+}
+.freeBox___54QJu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+.button {
+  display: flex;
+  flex-direction: column;
+  color: rgb(241, 238, 230);
+  font-size: 12px;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0);
+  border-radius: 4px;
+  padding: 10px 16px;
+  border: 1px solid rgb(53, 64, 82);
+}

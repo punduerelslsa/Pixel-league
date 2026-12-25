@@ -488,6 +488,59 @@
           "cssFilePath": "plasmic/blank_project/Plasmic運営ダッシュボード2.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "V6S7g103GY-S",
+          "name": "シーズン管理",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicシーズン管理.tsx",
+          "importSpec": {
+            "modulePath": "../pages/admin/seasons.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicシーズン管理.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/admin/seasons"
+        },
+        {
+          "id": "D6azd66fsMuw",
+          "name": "現在のシーズンカード",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic現在のシーズンカード.tsx",
+          "importSpec": {
+            "modulePath": "現在のシーズンカード.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic現在のシーズンカード.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "XoDL1K1cKOcz",
+          "name": "シーズン一覧データ",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicシーズン一覧データ.tsx",
+          "importSpec": {
+            "modulePath": "シーズン一覧データ.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicシーズン一覧データ.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "fhn2Wq9u0wGW",
+          "name": "運営シーズン管理全体",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmic運営シーズン管理全体.tsx",
+          "importSpec": {
+            "modulePath": "運営シーズン管理全体.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmic運営シーズン管理全体.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [
