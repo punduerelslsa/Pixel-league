@@ -112,12 +112,12 @@
         {
           "type": "renderModule",
           "assetId": "1HzcNaTrVab1",
-          "checksum": "27c5aff72bfe6bfac398cded123bc34c"
+          "checksum": "70783dafcb4f16e65938a0ed02574df5"
         },
         {
           "type": "cssRules",
           "assetId": "1HzcNaTrVab1",
-          "checksum": "27c5aff72bfe6bfac398cded123bc34c"
+          "checksum": "70783dafcb4f16e65938a0ed02574df5"
         },
         {
           "type": "renderModule",
@@ -540,11 +540,6 @@
           "checksum": "d9028fa6a3fc3251a87cf4660c8e55b7"
         },
         {
-          "assetId": "d1ZYgxyNNzsujdoovDYjrL",
-          "type": "projectCss",
-          "checksum": "ae6278ae55d546a8fc9dccae4f89bee8"
-        },
-        {
           "type": "renderModule",
           "assetId": "q7dhr9PYOGuU",
           "checksum": "b682f6997bd02d2d57c2448854dd18b9"
@@ -578,6 +573,11 @@
           "type": "icon",
           "assetId": "J2CUOJFHUokG",
           "checksum": "e37a7dc87acd3c680b5abefe00cc2d0b"
+        },
+        {
+          "assetId": "d1ZYgxyNNzsujdoovDYjrL",
+          "type": "projectCss",
+          "checksum": "ae6278ae55d546a8fc9dccae4f89bee8"
         }
       ],
       "codegenVersion": "0.0.3"

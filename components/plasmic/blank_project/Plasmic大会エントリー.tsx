@@ -352,7 +352,7 @@ function Plasmic大会エントリー__RenderFunc(props: {
                             sty.span__zCctQ
                           )}
                         >
-                          {"Discord \u30e6\u30fc\u30b6\u30fc\u540d"}
+                          {"Discord\u540d"}
                         </span>
                         <span
                           className={classNames(
@@ -411,7 +411,7 @@ function Plasmic大会エントリー__RenderFunc(props: {
                           )}
                         >
                           {
-                            "\u8868\u793a\u540d\u3067\u306f\u306a\u304f\u3001Discord\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+                            "PixelPUB\u5185\u3067\u4f7f\u7528\u3057\u3066\u3044\u308b\u540d\u524d\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044"
                           }
                         </span>
                       </div>
