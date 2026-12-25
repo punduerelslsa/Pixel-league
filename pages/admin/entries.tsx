@@ -337,9 +337,9 @@ function エントリー管理() {
       >
         <Plasmicエントリー管理
           overrides={{
-            totalCard: { props: { value: cardValue(data?.counts.total) } },
-            pendingCard: { props: { value: cardValue(data?.counts.pending) } },
-            approvedCard: { props: { value: cardValue(data?.counts.approved) } },
+            totalCard: { props: { value: cardValue(data?.counts.total), href: "#" } },
+            pendingCard: { props: { value: cardValue(data?.counts.pending), href: "#" } },
+            approvedCard: { props: { value: cardValue(data?.counts.approved), href: "#" } },
             filterAll: filterButton("all", "すべて"),
             filterPending: filterButton("pending", "承認待ち"),
             filterApproved: filterButton("approved", "承認済み"),
