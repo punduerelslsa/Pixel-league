@@ -112,11 +112,15 @@ export const Plasmic大会エントリー__ArgProps = new Array<ArgPropType>();
 export type Plasmic大会エントリー__OverridesType = {
   root?: Flex__<"div">;
   メインページレイアウト?: Flex__<typeof メインページレイアウト>;
-  form?: Flex__<"form">;
-  textbox?: Flex__<"input">;
-  textbox2?: Flex__<"input">;
-  checkbox?: Flex__<"input">;
-  button?: Flex__<"button">;
+  entryForm?: Flex__<"form">;
+  discordInput?: Flex__<"input">;
+  riotInput?: Flex__<"input">;
+  beginnerRadio?: Flex__<"input">;
+  experiencedRadio?: Flex__<"input">;
+  termsCheckbox?: Flex__<"input">;
+  turnstileMount?: Flex__<"div">;
+  submitButton?: Flex__<"button">;
+  entryMessage?: Flex__<"div">;
   footer?: Flex__<"footer">;
 };
 
@@ -164,13 +168,13 @@ function Plasmic大会エントリー__RenderFunc(props: {
   const stateSpecs: Parameters<typeof useDollarState>[0] = React.useMemo(
     () => [
       {
-        path: "textbox.value",
+        path: "discordInput.value",
         type: "private",
         variableType: "text",
         initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
       },
       {
-        path: "textbox2.value",
+        path: "riotInput.value",
         type: "private",
         variableType: "text",
         initFunc: ({ $props, $state, $queries, $q, $ctx }) => undefined
@@ -284,9 +288,9 @@ function Plasmic大会エントリー__RenderFunc(props: {
                   </div>
                 </section>
                 <form
-                  data-plasmic-name={"form"}
-                  data-plasmic-override={overrides.form}
-                  className={classNames("all", sty.form)}
+                  data-plasmic-name={"entryForm"}
+                  data-plasmic-override={overrides.entryForm}
+                  className={classNames("all", sty.entryForm)}
                 >
                   <section className={classNames("all", sty.section__mXqjj)}>
                     <div className={classNames("all", sty.freeBox__xsIlH)}>
@@ -361,34 +365,34 @@ function Plasmic大会エントリー__RenderFunc(props: {
                         </span>
                       </label>
                       <input
-                        data-plasmic-name={"textbox"}
-                        data-plasmic-override={overrides.textbox}
+                        data-plasmic-name={"discordInput"}
+                        data-plasmic-override={overrides.discordInput}
                         autocomplete={"off"}
                         className={classNames(
                           "all",
                           "input",
                           "input__d1ZYg",
-                          sty.textbox
+                          sty.discordInput
                         )}
                         id={"discord-name"}
                         name={"discordUsername"}
                         onChange={async (...eventArgs: any) => {
                           (e => {
                             generateStateOnChangeProp($state, [
-                              "textbox",
+                              "discordInput",
                               "value"
                             ])(e.target.value);
                           }).apply(null, eventArgs);
                         }}
                         placeholder={"username"}
                         ref={ref => {
-                          $refs["textbox"] = ref;
+                          $refs["discordInput"] = ref;
                         }}
-                        required={""}
+                        required={true}
                         type={"text"}
                         value={
                           generateStateValueProp($state, [
-                            "textbox",
+                            "discordInput",
                             "value"
                           ]) ?? ""
                         }
@@ -439,21 +443,21 @@ function Plasmic大会エントリー__RenderFunc(props: {
                         </span>
                       </label>
                       <input
-                        data-plasmic-name={"textbox2"}
-                        data-plasmic-override={overrides.textbox2}
+                        data-plasmic-name={"riotInput"}
+                        data-plasmic-override={overrides.riotInput}
                         autocomplete={"off"}
                         className={classNames(
                           "all",
                           "input",
                           "input__d1ZYg",
-                          sty.textbox2
+                          sty.riotInput
                         )}
                         id={"riot-id"}
                         name={"riotId"}
                         onChange={async (...eventArgs: any) => {
                           (e => {
                             generateStateOnChangeProp($state, [
-                              "textbox2",
+                              "riotInput",
                               "value"
                             ])(e.target.value);
                           }).apply(null, eventArgs);
@@ -461,13 +465,13 @@ function Plasmic大会エントリー__RenderFunc(props: {
                         pattern={"[^#]+#[^#]+"}
                         placeholder={"GameName#JP1"}
                         ref={ref => {
-                          $refs["textbox2"] = ref;
+                          $refs["riotInput"] = ref;
                         }}
-                        required={""}
+                        required={true}
                         type={"text"}
                         value={
                           generateStateValueProp($state, [
-                            "textbox2",
+                            "riotInput",
                             "value"
                           ]) ?? ""
                         }
@@ -587,14 +591,19 @@ function Plasmic大会エントリー__RenderFunc(props: {
                             </span>
                           </div>
                           <input
+                            data-plasmic-name={"beginnerRadio"}
+                            data-plasmic-override={overrides.beginnerRadio}
                             className={classNames(
                               "all",
                               "input",
                               "input__d1ZYg",
-                              sty.radioButton__zNp12
+                              sty.beginnerRadio
                             )}
-                            name={"entryCategory"}
-                            required={""}
+                            name={"experience"}
+                            ref={ref => {
+                              $refs["beginnerRadio"] = ref;
+                            }}
+                            required={true}
                             style={{ accentColor: "rgb(198,174,119)" }}
                             type={"radio"}
                             value={"beginner"}
@@ -683,14 +692,19 @@ function Plasmic大会エントリー__RenderFunc(props: {
                             </span>
                           </div>
                           <input
+                            data-plasmic-name={"experiencedRadio"}
+                            data-plasmic-override={overrides.experiencedRadio}
                             className={classNames(
                               "all",
                               "input",
                               "input__d1ZYg",
-                              sty.radioButton__ugw7V
+                              sty.experiencedRadio
                             )}
-                            name={"entryCategory"}
-                            required={""}
+                            name={"experience"}
+                            ref={ref => {
+                              $refs["experiencedRadio"] = ref;
+                            }}
+                            required={true}
                             style={{ accentColor: "rgb(198,174,119)" }}
                             type={"radio"}
                             value={"experienced"}
@@ -884,18 +898,23 @@ function Plasmic大会エントリー__RenderFunc(props: {
                     </PlasmicLink__>
                     <label className={classNames("all", sty.label__r9Uyd)}>
                       <input
-                        data-plasmic-name={"checkbox"}
-                        data-plasmic-override={overrides.checkbox}
+                        data-plasmic-name={"termsCheckbox"}
+                        data-plasmic-override={overrides.termsCheckbox}
+                        checked={false}
                         className={classNames(
                           "all",
                           "input",
                           "input__d1ZYg",
-                          sty.checkbox
+                          sty.termsCheckbox
                         )}
-                        name={"agreement"}
-                        required={""}
+                        name={"agreed"}
+                        ref={ref => {
+                          $refs["termsCheckbox"] = ref;
+                        }}
+                        required={true}
                         style={{ accentColor: "rgb(198,174,119)" }}
                         type={"checkbox"}
+                        value={"true"}
                       />
 
                       <span
@@ -914,15 +933,24 @@ function Plasmic大会エントリー__RenderFunc(props: {
                     </label>
                   </section>
                   <section className={classNames("all", sty.section___7Ll9K)}>
+                    <div
+                      data-plasmic-name={"turnstileMount"}
+                      data-plasmic-override={overrides.turnstileMount}
+                      className={classNames("all", sty.turnstileMount)}
+                    />
+
                     <button
-                      data-plasmic-name={"button"}
-                      data-plasmic-override={overrides.button}
+                      data-plasmic-name={"submitButton"}
+                      data-plasmic-override={overrides.submitButton}
                       className={classNames(
                         "all",
                         "button",
                         "button__d1ZYg",
-                        sty.button
+                        sty.submitButton
                       )}
+                      ref={ref => {
+                        $refs["submitButton"] = ref;
+                      }}
                       style={{ borderImage: "none" }}
                       type={"button"}
                     >
@@ -949,6 +977,17 @@ function Plasmic大会エントリー__RenderFunc(props: {
                         {"\u2192"}
                       </span>
                     </button>
+                    <div
+                      data-plasmic-name={"entryMessage"}
+                      data-plasmic-override={overrides.entryMessage}
+                      className={classNames(
+                        "all",
+                        "__wab_text",
+                        sty.entryMessage
+                      )}
+                    >
+                      {"\u53d7\u4ed8\u72b6\u6cc1\u3092\u78ba\u8a8d\u4e2d\u2026"}
+                    </div>
                     <div className={classNames("all", sty.freeBox__ertgn)}>
                       <span
                         className={classNames(
@@ -996,27 +1035,49 @@ const PlasmicDescendants = {
   root: [
     "root",
     "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
-    "form",
-    "textbox",
-    "textbox2",
-    "checkbox",
-    "button",
+    "entryForm",
+    "discordInput",
+    "riotInput",
+    "beginnerRadio",
+    "experiencedRadio",
+    "termsCheckbox",
+    "turnstileMount",
+    "submitButton",
+    "entryMessage",
     "footer"
   ],
   メインページレイアウト: [
     "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
-    "form",
-    "textbox",
-    "textbox2",
-    "checkbox",
-    "button",
+    "entryForm",
+    "discordInput",
+    "riotInput",
+    "beginnerRadio",
+    "experiencedRadio",
+    "termsCheckbox",
+    "turnstileMount",
+    "submitButton",
+    "entryMessage",
     "footer"
   ],
-  form: ["form", "textbox", "textbox2", "checkbox", "button"],
-  textbox: ["textbox"],
-  textbox2: ["textbox2"],
-  checkbox: ["checkbox"],
-  button: ["button"],
+  entryForm: [
+    "entryForm",
+    "discordInput",
+    "riotInput",
+    "beginnerRadio",
+    "experiencedRadio",
+    "termsCheckbox",
+    "turnstileMount",
+    "submitButton",
+    "entryMessage"
+  ],
+  discordInput: ["discordInput"],
+  riotInput: ["riotInput"],
+  beginnerRadio: ["beginnerRadio"],
+  experiencedRadio: ["experiencedRadio"],
+  termsCheckbox: ["termsCheckbox"],
+  turnstileMount: ["turnstileMount"],
+  submitButton: ["submitButton"],
+  entryMessage: ["entryMessage"],
   footer: ["footer"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
@@ -1025,11 +1086,15 @@ type DescendantsType<T extends NodeNameType> =
 type NodeDefaultElementType = {
   root: "div";
   メインページレイアウト: typeof メインページレイアウト;
-  form: "form";
-  textbox: "input";
-  textbox2: "input";
-  checkbox: "input";
-  button: "button";
+  entryForm: "form";
+  discordInput: "input";
+  riotInput: "input";
+  beginnerRadio: "input";
+  experiencedRadio: "input";
+  termsCheckbox: "input";
+  turnstileMount: "div";
+  submitButton: "button";
+  entryMessage: "div";
   footer: "footer";
 };
 
@@ -1098,11 +1163,15 @@ export const Plasmic大会エントリー = Object.assign(
     メインページレイアウト: makeNodeComponent(
       "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
     ),
-    form: makeNodeComponent("form"),
-    textbox: makeNodeComponent("textbox"),
-    textbox2: makeNodeComponent("textbox2"),
-    checkbox: makeNodeComponent("checkbox"),
-    button: makeNodeComponent("button"),
+    entryForm: makeNodeComponent("entryForm"),
+    discordInput: makeNodeComponent("discordInput"),
+    riotInput: makeNodeComponent("riotInput"),
+    beginnerRadio: makeNodeComponent("beginnerRadio"),
+    experiencedRadio: makeNodeComponent("experiencedRadio"),
+    termsCheckbox: makeNodeComponent("termsCheckbox"),
+    turnstileMount: makeNodeComponent("turnstileMount"),
+    submitButton: makeNodeComponent("submitButton"),
+    entryMessage: makeNodeComponent("entryMessage"),
     footer: makeNodeComponent("footer"),
 
     // Metadata about props expected for Plasmic大会エントリー
