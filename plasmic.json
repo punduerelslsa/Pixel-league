@@ -671,6 +671,33 @@
           "cssFilePath": "plasmic/blank_project/PlasmicButton.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "vermLeKzGpLD",
+          "name": "エントリー管理",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicエントリー管理.tsx",
+          "importSpec": {
+            "modulePath": "../pages/admin/entries.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicエントリー管理.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/admin/entries"
+        },
+        {
+          "id": "3PsN4YGn9AXI",
+          "name": "EntryRow",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/PlasmicEntryRow.tsx",
+          "importSpec": {
+            "modulePath": "EntryRow.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/PlasmicEntryRow.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [

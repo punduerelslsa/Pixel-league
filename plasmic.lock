@@ -578,6 +578,26 @@
           "assetId": "d1ZYgxyNNzsujdoovDYjrL",
           "type": "projectCss",
           "checksum": "ae6278ae55d546a8fc9dccae4f89bee8"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "vermLeKzGpLD",
+          "checksum": "9344950f287b7e6cad11931db156c6ae"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "vermLeKzGpLD",
+          "checksum": "9344950f287b7e6cad11931db156c6ae"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "3PsN4YGn9AXI",
+          "checksum": "9f46b0df27c93f7dcafdf146e358ca91"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "3PsN4YGn9AXI",
+          "checksum": "9f46b0df27c93f7dcafdf146e358ca91"
         }
       ],
       "codegenVersion": "0.0.3"
