@@ -289,14 +289,22 @@ function エントリー管理() {
               key={entry.id}
               overrides={{
                 root: { props: { style: { width: "100%", boxSizing: "border-box" } } },
-                discordName: { props: { children: entry.discord_username } },
-                riotId: { props: { children: displayedRiotId } },
-                experienceText: {
-                  props: {
-                    children: entry.experience === "beginner" ? "初心者"
-                      : entry.experience === "experienced" ? "経験者" : "—"
-                  }
-                },
+discordName: {
+  props: {
+    children: entry.discord_username,
+    style: { color: "var(--token-LVfqLCeEIvX6, #f1eee6)" }
+  }
+},
+riotId: {
+  props: { children: displayedRiotId }
+},
+experienceText: {
+  props: {
+    children: entry.experience === "beginner" ? "初心者"
+      : entry.experience === "experienced" ? "経験者" : "—",
+    style: { color: "var(--token-LVfqLCeEIvX6, #f1eee6)" }
+  }
+},
                 entryDate: { props: { children: formatEntryDate(entry.created_at) } },
                 statusText: {
                   props: {
