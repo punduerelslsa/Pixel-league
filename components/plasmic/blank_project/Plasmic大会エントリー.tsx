@@ -115,8 +115,10 @@ export type Plasmic大会エントリー__OverridesType = {
   entryForm?: Flex__<"form">;
   discordInput?: Flex__<"input">;
   riotInput?: Flex__<"input">;
+  link?: Flex__<"a"> & Partial<LinkProps>;
   beginnerRadio?: Flex__<"input">;
   experiencedRadio?: Flex__<"input">;
+  termsLink?: Flex__<"a"> & Partial<LinkProps>;
   termsCheckbox?: Flex__<"input">;
   turnstileMount?: Flex__<"div">;
   submitButton?: Flex__<"button">;
@@ -493,12 +495,14 @@ function Plasmic大会エントリー__RenderFunc(props: {
                         </span>
                       </div>
                       <PlasmicLink__
+                        data-plasmic-name={"link"}
+                        data-plasmic-override={overrides.link}
                         className={classNames(
                           "all",
                           "a",
                           "a__d1ZYg",
                           "__wab_text",
-                          sty.link__mmTy
+                          sty.link
                         )}
                         component={Link}
                         href={
@@ -841,18 +845,20 @@ function Plasmic大会エントリー__RenderFunc(props: {
                       </div>
                     </div>
                     <PlasmicLink__
+                      data-plasmic-name={"termsLink"}
+                      data-plasmic-override={overrides.termsLink}
                       className={classNames(
                         "all",
                         "a",
                         "a__d1ZYg",
-                        sty.link__bRwR
+                        sty.termsLink
                       )}
                       component={Link}
-                      href={"/terms"}
+                      href={"#"}
                       legacyBehavior={false}
                       platform={"nextjs"}
                       rel={"noopener noreferrer"}
-                      target={"_blank"}
+                      target={undefined}
                     >
                       <div className={classNames("all", sty.freeBox__sLSb)}>
                         <div className={classNames("all", sty.freeBox___1HB0X)}>
@@ -1038,8 +1044,10 @@ const PlasmicDescendants = {
     "entryForm",
     "discordInput",
     "riotInput",
+    "link",
     "beginnerRadio",
     "experiencedRadio",
+    "termsLink",
     "termsCheckbox",
     "turnstileMount",
     "submitButton",
@@ -1051,8 +1059,10 @@ const PlasmicDescendants = {
     "entryForm",
     "discordInput",
     "riotInput",
+    "link",
     "beginnerRadio",
     "experiencedRadio",
+    "termsLink",
     "termsCheckbox",
     "turnstileMount",
     "submitButton",
@@ -1063,8 +1073,10 @@ const PlasmicDescendants = {
     "entryForm",
     "discordInput",
     "riotInput",
+    "link",
     "beginnerRadio",
     "experiencedRadio",
+    "termsLink",
     "termsCheckbox",
     "turnstileMount",
     "submitButton",
@@ -1072,8 +1084,10 @@ const PlasmicDescendants = {
   ],
   discordInput: ["discordInput"],
   riotInput: ["riotInput"],
+  link: ["link"],
   beginnerRadio: ["beginnerRadio"],
   experiencedRadio: ["experiencedRadio"],
+  termsLink: ["termsLink"],
   termsCheckbox: ["termsCheckbox"],
   turnstileMount: ["turnstileMount"],
   submitButton: ["submitButton"],
@@ -1089,8 +1103,10 @@ type NodeDefaultElementType = {
   entryForm: "form";
   discordInput: "input";
   riotInput: "input";
+  link: "a";
   beginnerRadio: "input";
   experiencedRadio: "input";
+  termsLink: "a";
   termsCheckbox: "input";
   turnstileMount: "div";
   submitButton: "button";
@@ -1166,8 +1182,10 @@ export const Plasmic大会エントリー = Object.assign(
     entryForm: makeNodeComponent("entryForm"),
     discordInput: makeNodeComponent("discordInput"),
     riotInput: makeNodeComponent("riotInput"),
+    link: makeNodeComponent("link"),
     beginnerRadio: makeNodeComponent("beginnerRadio"),
     experiencedRadio: makeNodeComponent("experiencedRadio"),
+    termsLink: makeNodeComponent("termsLink"),
     termsCheckbox: makeNodeComponent("termsCheckbox"),
     turnstileMount: makeNodeComponent("turnstileMount"),
     submitButton: makeNodeComponent("submitButton"),

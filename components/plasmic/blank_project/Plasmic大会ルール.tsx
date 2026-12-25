@@ -60,6 +60,7 @@ import {
 } from "@plasmicapp/react-web/lib/host";
 
 import メインページレイアウト from "../../\u30E1\u30A4\u30F3\u30DA\u30FC\u30B8\u30EC\u30A4\u30A2\u30A6\u30C8"; // plasmic-import: KziQz-DYMLR4/component
+import TermsContent from "../../TermsContent"; // plasmic-import: q7dhr9PYOGuU/component
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/projectModule
 import { _useStyleTokens } from "./PlasmicStyleTokensProvider"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/styleTokensProvider
 
@@ -112,6 +113,7 @@ export const Plasmic大会ルール__ArgProps = new Array<ArgPropType>();
 export type Plasmic大会ルール__OverridesType = {
   root?: Flex__<"div">;
   メインページレイアウト?: Flex__<typeof メインページレイアウト>;
+  termsContent?: Flex__<typeof TermsContent>;
 };
 
 export interface Default大会ルールProps {}
@@ -937,189 +939,12 @@ function Plasmic大会ルール__RenderFunc(props: {
                       </div>
                     </div>
                   </div>
-                  <div className={classNames("all", sty.freeBox__cHSvB)}>
-                    <div className={classNames("all", sty.freeBox__lom4I)}>
-                      <div className={classNames("all", sty.freeBox__dztEl)}>
-                        <span
-                          className={classNames(
-                            "all",
-                            "span",
-                            "span__d1ZYg",
-                            "__wab_text",
-                            sty.span___0ZpLt
-                          )}
-                        >
-                          {"TERMS & CONDITIONS"}
-                        </span>
-                      </div>
-                      <div className={classNames("all", sty.freeBox__j0DLq)}>
-                        <span
-                          className={classNames(
-                            "all",
-                            "span",
-                            "span__d1ZYg",
-                            "__wab_text",
-                            sty.span___4OEx
-                          )}
-                        >
-                          {"\u53c2\u52a0\u898f\u7d04"}
-                        </span>
-                      </div>
-                    </div>
-                    <div
-                      className={classNames("all", sty.freeBox__d9Ry6)}
-                      id={"rule-06"}
-                      style={{ scrollMarginTop: "24px" }}
-                    >
-                      <div className={classNames("all", sty.freeBox__rWgz9)}>
-                        <div className={classNames("all", sty.freeBox__sUJkK)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__gEgX7
-                            )}
-                          >
-                            {"06"}
-                          </span>
-                        </div>
-                        <div className={classNames("all", sty.freeBox___5Ryxw)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__nhVRh
-                            )}
-                          >
-                            {"\u53c2\u52a0\u898f\u7d04"}
-                          </span>
-                        </div>
-                      </div>
-                      <div className={classNames("all", sty.freeBox__dE92)} />
+                  <TermsContent
+                    data-plasmic-name={"termsContent"}
+                    data-plasmic-override={overrides.termsContent}
+                    className={classNames("__wab_instance", sty.termsContent)}
+                  />
 
-                      <div className={classNames("all", sty.freeBox__djWy8)}>
-                        <span
-                          className={classNames(
-                            "all",
-                            "span",
-                            "span__d1ZYg",
-                            "__wab_text",
-                            sty.span__uYcU1
-                          )}
-                        >
-                          {
-                            "\u53c2\u52a0\u8005\u306f\u4e92\u3044\u3092\u5c0a\u91cd\u3057\u3001\u521d\u5fc3\u8005\u30fb\u7d4c\u9a13\u8005\u3092\u554f\u308f\u305a\u3001\u697d\u3057\u304f\u30d7\u30ec\u30a4\u3067\u304d\u308b\u74b0\u5883\u3065\u304f\u308a\u306b\u5354\u529b\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
-                          }
-                        </span>
-                      </div>
-                    </div>
-                    <div
-                      className={classNames("all", sty.freeBox___831H1)}
-                      id={"rule-07"}
-                      style={{ scrollMarginTop: "24px" }}
-                    >
-                      <div className={classNames("all", sty.freeBox__ySyj)}>
-                        <div className={classNames("all", sty.freeBox__gcFHo)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__nIysS
-                            )}
-                          >
-                            {"07"}
-                          </span>
-                        </div>
-                        <div className={classNames("all", sty.freeBox__dpk7U)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__yMuxa
-                            )}
-                          >
-                            {"\u7981\u6b62\u4e8b\u9805"}
-                          </span>
-                        </div>
-                      </div>
-                      <div className={classNames("all", sty.freeBox___9Vs0M)} />
-
-                      <div className={classNames("all", sty.freeBox__rt6X)}>
-                        <span
-                          className={classNames(
-                            "all",
-                            "span",
-                            "span__d1ZYg",
-                            "__wab_text",
-                            sty.span__wcBj
-                          )}
-                        >
-                          {
-                            "\u66b4\u8a00\u3001\u5acc\u304c\u3089\u305b\u3001\u4e0d\u6b63\u884c\u70ba\u306a\u3069\u3001\u4ed6\u306e\u53c2\u52a0\u8005\u3084\u5927\u4f1a\u904b\u55b6\u306b\u8ff7\u60d1\u3092\u304b\u3051\u308b\u884c\u70ba\u3092\u7981\u6b62\u3057\u307e\u3059\u3002"
-                          }
-                        </span>
-                      </div>
-                    </div>
-                    <div
-                      className={classNames("all", sty.freeBox___0Iaa)}
-                      id={"rule-08"}
-                      style={{ scrollMarginTop: "24px" }}
-                    >
-                      <div className={classNames("all", sty.freeBox__pL0Xs)}>
-                        <div className={classNames("all", sty.freeBox___7Ftp)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__nZsk6
-                            )}
-                          >
-                            {"08"}
-                          </span>
-                        </div>
-                        <div className={classNames("all", sty.freeBox___7R3ZQ)}>
-                          <span
-                            className={classNames(
-                              "all",
-                              "span",
-                              "span__d1ZYg",
-                              "__wab_text",
-                              sty.span__ikV09
-                            )}
-                          >
-                            {"\u904b\u55b6\u5bfe\u5fdc"}
-                          </span>
-                        </div>
-                      </div>
-                      <div className={classNames("all", sty.freeBox__rl3Qk)} />
-
-                      <div className={classNames("all", sty.freeBox__lJkPh)}>
-                        <span
-                          className={classNames(
-                            "all",
-                            "span",
-                            "span__d1ZYg",
-                            "__wab_text",
-                            sty.span___17UlZ
-                          )}
-                        >
-                          {
-                            "\u5927\u4f1a\u9032\u884c\u4e0a\u306e\u554f\u984c\u304c\u767a\u751f\u3057\u305f\u5834\u5408\u306f\u3001\u904b\u55b6\u3078\u3054\u76f8\u8ac7\u304f\u3060\u3055\u3044\u3002"
-                          }
-                        </span>
-                      </div>
-                    </div>
-                  </div>
                   <PlasmicLink__
                     className={classNames(
                       "all",
@@ -1215,11 +1040,14 @@ function Plasmic大会ルール__RenderFunc(props: {
 const PlasmicDescendants = {
   root: [
     "root",
-    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
+    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
+    "termsContent"
   ],
   メインページレイアウト: [
-    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
-  ]
+    "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
+    "termsContent"
+  ],
+  termsContent: ["termsContent"]
 } as const;
 type NodeNameType = keyof typeof PlasmicDescendants;
 type DescendantsType<T extends NodeNameType> =
@@ -1227,6 +1055,7 @@ type DescendantsType<T extends NodeNameType> =
 type NodeDefaultElementType = {
   root: "div";
   メインページレイアウト: typeof メインページレイアウト;
+  termsContent: typeof TermsContent;
 };
 
 type ReservedPropsType = "variants" | "args" | "overrides";
@@ -1294,6 +1123,7 @@ export const Plasmic大会ルール = Object.assign(
     メインページレイアウト: makeNodeComponent(
       "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
     ),
+    termsContent: makeNodeComponent("termsContent"),
 
     // Metadata about props expected for Plasmic大会ルール
     internalVariantProps: Plasmic大会ルール__VariantProps,

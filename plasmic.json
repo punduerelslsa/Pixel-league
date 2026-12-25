@@ -632,6 +632,45 @@
           "cssFilePath": "plasmic/blank_project/PlasmicSelect.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "q7dhr9PYOGuU",
+          "name": "TermsContent",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/PlasmicTermsContent.tsx",
+          "importSpec": {
+            "modulePath": "TermsContent.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/PlasmicTermsContent.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "ZqNkV8VBiA35",
+          "name": "TermsModal",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/PlasmicTermsModal.tsx",
+          "importSpec": {
+            "modulePath": "TermsModal.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/PlasmicTermsModal.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "cXW1J0rVga8r",
+          "name": "Button",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/PlasmicButton.tsx",
+          "importSpec": {
+            "modulePath": "Button.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/PlasmicButton.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [
@@ -689,6 +728,11 @@
           "id": "B8TxjZ4TT5IB",
           "name": "ChevronDownIcon",
           "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__ChevronDown.tsx"
+        },
+        {
+          "id": "J2CUOJFHUokG",
+          "name": "CircleIcon",
+          "moduleFilePath": "plasmic/blank_project/icons/PlasmicIcon__Circle.tsx"
         }
       ],
       "images": [
