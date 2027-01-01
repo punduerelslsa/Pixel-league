@@ -698,6 +698,19 @@
           "cssFilePath": "plasmic/blank_project/PlasmicEntryRow.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "pbOjHUEtFa4K",
+          "name": "エントリー状況",
+          "type": "managed",
+          "projectId": "d1ZYgxyNNzsujdoovDYjrL",
+          "renderModuleFilePath": "plasmic/blank_project/Plasmicエントリー状況.tsx",
+          "importSpec": {
+            "modulePath": "エントリー状況.tsx"
+          },
+          "cssFilePath": "plasmic/blank_project/Plasmicエントリー状況.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
         }
       ],
       "icons": [

@@ -20,11 +20,9 @@ import { useRouter } from "next/router";
 import {
   Flex as Flex__,
   MultiChoiceArg,
-  PlasmicDataSourceContextProvider as PlasmicDataSourceContextProvider__,
   PlasmicIcon as PlasmicIcon__,
   PlasmicImg as PlasmicImg__,
   PlasmicLink as PlasmicLink__,
-  PlasmicPageGuard as PlasmicPageGuard__,
   SingleBooleanChoiceArg,
   SingleChoiceArg,
   Stack as Stack__,
@@ -47,7 +45,6 @@ import {
   pick,
   renderPlasmicSlot,
   set as $stateSet,
-  useCurrentUser,
   useDollarState,
   usePlasmicTranslator,
   useTrigger,
@@ -363,7 +360,7 @@ function Plasmicカウントダウン__RenderFunc(props: {
             sty.countdownDate
           )}
         >
-          {"2027.01.15 FRI / 21:00 JST"}
+          {"2027.01.16 SAT / 21:00 JST"}
         </span>
       </div>
     </section>

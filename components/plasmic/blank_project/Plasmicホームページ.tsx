@@ -20,11 +20,9 @@ import { useRouter } from "next/router";
 import {
   Flex as Flex__,
   MultiChoiceArg,
-  PlasmicDataSourceContextProvider as PlasmicDataSourceContextProvider__,
   PlasmicIcon as PlasmicIcon__,
   PlasmicImg as PlasmicImg__,
   PlasmicLink as PlasmicLink__,
-  PlasmicPageGuard as PlasmicPageGuard__,
   SingleBooleanChoiceArg,
   SingleChoiceArg,
   Stack as Stack__,
@@ -47,7 +45,6 @@ import {
   pick,
   renderPlasmicSlot,
   set as $stateSet,
-  useCurrentUser,
   useDollarState,
   usePlasmicTranslator,
   useTrigger,
@@ -60,6 +57,7 @@ import {
 } from "@plasmicapp/react-web/lib/host";
 
 import メインページレイアウト from "../../\u30E1\u30A4\u30F3\u30DA\u30FC\u30B8\u30EC\u30A4\u30A2\u30A6\u30C8"; // plasmic-import: KziQz-DYMLR4/component
+import エントリー状況 from "../../\u30A8\u30F3\u30C8\u30EA\u30FC\u72B6\u6CC1"; // plasmic-import: pbOjHUEtFa4K/component
 import カウントダウン from "../../\u30AB\u30A6\u30F3\u30C8\u30C0\u30A6\u30F3"; // plasmic-import: g-DWOV4WOMG-/component
 import お知らせ from "../../\u304A\u77E5\u3089\u305B"; // plasmic-import: 02t3qA60odh1/component
 import { _useGlobalVariants } from "./plasmic"; // plasmic-import: d1ZYgxyNNzsujdoovDYjrL/projectModule
@@ -114,6 +112,7 @@ export const Plasmicホームページ__ArgProps = new Array<ArgPropType>();
 export type Plasmicホームページ__OverridesType = {
   root?: Flex__<"div">;
   メインページレイアウト?: Flex__<typeof メインページレイアウト>;
+  エントリー状況?: Flex__<typeof エントリー状況>;
   link?: Flex__<"a"> & Partial<LinkProps>;
   カウントダウン?: Flex__<typeof カウントダウン>;
   お知らせ?: Flex__<typeof お知らせ>;
@@ -360,6 +359,14 @@ function Plasmicホームページ__RenderFunc(props: {
                     </div>
                   </div>
                 </section>
+                <エントリー状況
+                  data-plasmic-name={
+                    "\u30a8\u30f3\u30c8\u30ea\u30fc\u72b6\u6cc1"
+                  }
+                  data-plasmic-override={overrides.エントリー状況}
+                  className={classNames("__wab_instance", sty.エントリー状況)}
+                />
+
                 <PlasmicLink__
                   data-plasmic-name={"link"}
                   data-plasmic-override={overrides.link}
@@ -501,6 +508,7 @@ const PlasmicDescendants = {
   root: [
     "root",
     "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
+    "\u30a8\u30f3\u30c8\u30ea\u30fc\u72b6\u6cc1",
     "link",
     "\u30ab\u30a6\u30f3\u30c8\u30c0\u30a6\u30f3",
     "\u304a\u77e5\u3089\u305b",
@@ -508,11 +516,13 @@ const PlasmicDescendants = {
   ],
   メインページレイアウト: [
     "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8",
+    "\u30a8\u30f3\u30c8\u30ea\u30fc\u72b6\u6cc1",
     "link",
     "\u30ab\u30a6\u30f3\u30c8\u30c0\u30a6\u30f3",
     "\u304a\u77e5\u3089\u305b",
     "footer"
   ],
+  エントリー状況: ["\u30a8\u30f3\u30c8\u30ea\u30fc\u72b6\u6cc1"],
   link: ["link"],
   カウントダウン: ["\u30ab\u30a6\u30f3\u30c8\u30c0\u30a6\u30f3"],
   お知らせ: ["\u304a\u77e5\u3089\u305b"],
@@ -524,6 +534,7 @@ type DescendantsType<T extends NodeNameType> =
 type NodeDefaultElementType = {
   root: "div";
   メインページレイアウト: typeof メインページレイアウト;
+  エントリー状況: typeof エントリー状況;
   link: "a";
   カウントダウン: typeof カウントダウン;
   お知らせ: typeof お知らせ;
@@ -594,6 +605,9 @@ export const Plasmicホームページ = Object.assign(
     // Helper components rendering sub-elements
     メインページレイアウト: makeNodeComponent(
       "\u30e1\u30a4\u30f3\u30da\u30fc\u30b8\u30ec\u30a4\u30a2\u30a6\u30c8"
+    ),
+    エントリー状況: makeNodeComponent(
+      "\u30a8\u30f3\u30c8\u30ea\u30fc\u72b6\u6cc1"
     ),
     link: makeNodeComponent("link"),
     カウントダウン: makeNodeComponent(

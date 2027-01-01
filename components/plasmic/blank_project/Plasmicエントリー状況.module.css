@@ -1,0 +1,117 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: auto;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 0;
+}
+.freeBox__j2LgD {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 110px;
+  font-family: "Arial";
+  color: rgb(245, 243, 235);
+  column-gap: 24px;
+  background: rgb(13, 20, 32);
+  border-radius: 3px;
+  padding: 20px 28px;
+  border: 1px solid rgb(43, 53, 69);
+}
+.freeBox__i73Mc {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  row-gap: 8px;
+}
+.freeBox__q3Tc6 {
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: rgb(197, 172, 117);
+}
+.freeBox__bIan {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 700;
+}
+.freeBox___3XVrW {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  column-gap: 6px;
+}
+.freeBox__lThIc {
+  display: flex;
+  flex-direction: column;
+  font-size: 42px;
+  font-weight: 900;
+  line-height: 1;
+}
+.freeBox__mhLm {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+.freeBox__lu57Q {
+  display: flex;
+  flex-direction: column;
+  width: 1px;
+  height: 48px;
+  background: rgb(43, 53, 69);
+  flex-shrink: 0;
+}
+.freeBox__ozfJ4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+  row-gap: 6px;
+}
+.freeBox__momVb {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  color: rgb(160, 170, 186);
+}
+.freeBox__ja9Hg {
+  display: flex;
+  flex-direction: column;
+  font-size: 26px;
+  font-weight: 800;
+}
+.span__pa2Le {
+  font-size: 11px;
+}
+.freeBox___1Y40K {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+  row-gap: 6px;
+}
+.freeBox__lh9Nx {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  color: rgb(160, 170, 186);
+}
+.freeBox__pvY1O {
+  display: flex;
+  flex-direction: column;
+  font-size: 26px;
+  font-weight: 800;
+}
+.span__dqNXw {
+  font-size: 11px;
+}
